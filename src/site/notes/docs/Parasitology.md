@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-11-02T19:26:56.490+05:30","updated":"2026-11-25T20:24:04.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-11-02T19:26:56.490+05:30","updated":"2026-12-08T20:00:16.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
 ---
 
 links
@@ -44,11 +44,10 @@ classification
 			1. [[docs/Parasitology Examples#Diphyllobothrium latum\|Diphyllobothrium DLatum]] / Fish tapeworm
 		2. Cyclophyllidea
 			1. hymenolepis nana
-			2. [[docs/Parasitology Examples#Echinococcus granulosa\|Echinococcus Granulosa]]
+			2. [[docs/helminths#Echinococcus granulosa\|Echinococcus granulosa]]
 			3. Diphylidium caninum : also known as flea tapeworm
-			4. Taenia species : Taenia Saginata(Beef Tapeworm) , Taenia solium (pork tapeworm)
-		3. echinococcus granulosa, taenia species
-<!--SR:!2026-10-18,2,185-->
+			4. Taenia species : [[docs/helminths#Taenia Saginata\|Taenia Saginata]] , [[docs/helminths#Taenia solium (Pork Tapeworm)\|Taenia Solium]]
+	<!--SR:!2026-10-18,2,185-->
 
 
 

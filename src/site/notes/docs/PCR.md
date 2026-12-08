@@ -1,11 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-09-06T19:19:30.890+05:30","updated":"2026-09-17T12:16:54.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-12-03T19:07:07.630+05:30","updated":"2026-11-27T10:11:06.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
 ---
 
 
 
-**Definition:**  
-PCR is an **in-vitro molecular biology technique used to amplify a specific DNA sequence**, producing millions of copies from a small amount of template DNA.
+**Definition:**  **Polymerase Chain Reaction (PCR)** amplifies a specific target DNA sequence exponentially across **25–40 thermal cycles**
 
 ### Principle
 
@@ -33,6 +32,16 @@ Taq DNA polymerase adds dNTPs to the primers and synthesizes the **new DNA stran
 These three steps are repeated for approximately **25–40 cycles**, resulting in exponential amplification of the target DNA.
 
 
+What happens in annealing 
+During annealing primer binds due to which DNA polymerase get access to exact starting point and free 3-OH group . Without primer binding taq polymerase can't synthesize new DNA strand 
+
+What happens in extension 
+In this step taq DNA polymerase binds to 3-OH end of annealed primer make new copy of complementary template dna to new dna strand 
+During this 4 things happens : 
+1. **enzyme activation(temp** rises and this is optimum for taq DNA polymerase ), 
+2. **dNTPs bind** (- Polymerase primer ke 3'-OH group par master mix mein maujood free nucleotides (**dATP, dTTP, dGTP, dCTP**) ko template strand ke base-pairing rule (A=T, G$\equiv\text{C}$) ke hisaab se ek-ek karke jodta hai.) - 
+3. **Direction aur Bond Formation:** Naya strand hamesha 5' $\rightarrow$ 3' direction mein banta hai. Har nucleotide judne par phosphodiester bond banta hai aur ek pyrophosphate ($\text{PP}_i$) release hota hai.
+4. $\text{Mg}^{2+}$ **Cofactor ka Role:** Buffer mein maujood $\text{MgCl}_2$ se milne wale $\text{Mg}^{2+}$ ions enzyme ke active site ko stabilize karte hain aur phosphodiester bond banane mein madad karte hain.
 ### Applications in MLT
 - Detection of **infectious organisms** such as bacteria and viruses
 - Detection of **genetic mutations**

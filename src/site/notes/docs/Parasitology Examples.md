@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-10-17T09:23:03.180+05:30","updated":"2026-10-17T08:12:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-10-17T09:23:03.180+05:30","updated":"2026-12-08T19:21:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
 ---
 
 
@@ -79,11 +79,7 @@
 7. The larva develops into the **plerocercoid larva** (Stage 3) inside the fish.
 8. The plerocercoid larva is the **infective stage for humans**.
 
-#### E. Echinococcus granulosa
-- if human gets infected with this , a cyst is formed in liver called hydatid cyst
-- diagnosis: casoni intradermal test
-- **Quest** the **casoni test antigen** is derived from  :: is a skin test: this echinococcus granulas antigen is collected from human or animal and is sterlized   using seitz or membrane filtration, left with small amount of antigen. now this fluid(0.2ml) intradermally is injected to a suspected person with infection and we also inject normal saline in other hand. if person is infected then rexn will be positive, rexn 5cm swollen see in half hour.
-<!--SR:!2026-10-21,5,230-->
+
 
 ---
 

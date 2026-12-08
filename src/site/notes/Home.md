@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-08T20:01:04.630+05:30","updated":"2026-10-13T19:15:40.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-08T20:01:04.630+05:30","updated":"2026-11-25T20:35:42.000+05:30","dg-note-properties":{}}
 ---
 
 
@@ -33,6 +33,7 @@ A living repository of notes, clinical protocols, reference ranges, and laborato
 ### 3. Histology
 - [[docs/Histology\|Histology]]
 - [[docs/Histology Staining\|Histology Staining]]
+- [[docs/Cytology\|Cytology]]
 
 ### 4. Immunology
 - [[docs/Anemia\|Anemia]]
