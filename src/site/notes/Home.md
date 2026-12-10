@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-08T20:01:04.630+05:30","updated":"2026-11-25T20:35:42.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-12-10T09:15:46.059+05:30","updated":"2026-12-09T18:42:12.000+05:30","dg-note-properties":{}}
 ---
 
 
@@ -26,6 +26,7 @@ A living repository of notes, clinical protocols, reference ranges, and laborato
 ### 1. Biochemical Technique
 - [[docs/Enzymes\|Enzymes]]
 - [[docs/Chromatography\|Chromatography]]
+- [[docs/Electrophoresis\|Electrophoresis]]
 
 ### 2. Clinical Biochem and Microbiology
 - [[docs/Mycology\|Mycology]]
