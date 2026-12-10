@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/mycology/","tags":["sem4","flashcards/sem4"],"created":"2026-11-24T18:14:38.910+05:30","updated":"2026-12-08T20:04:48.000+05:30","dg-note-properties":{"Sem4Sub":"Clinical-biochem-and-microbio","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
+{"dg-publish":true,"permalink":"/docs/mycology/","tags":["sem4","flashcards/sem4"],"created":"2026-12-09T07:03:03.670+05:30","updated":"2026-12-08T20:04:48.000+05:30","dg-note-properties":{"Sem4Sub":"Clinical-biochem-and-microbio","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
 ---
 
 - [[docs/Mycology#Introduction\|Introduction]]

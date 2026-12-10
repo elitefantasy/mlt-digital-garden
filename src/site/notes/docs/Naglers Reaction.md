@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/naglers-reaction/","created":"2026-08-16T08:09:22.080+05:30","updated":"2026-09-08T20:12:38.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/docs/naglers-reaction/","created":"2026-09-09T08:58:03.144+05:30","updated":"2026-09-08T20:12:38.000+05:30","dg-note-properties":{}}
 ---
 
 #microbiology 

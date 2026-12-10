@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-12-03T19:07:07.630+05:30","updated":"2026-11-27T10:11:06.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-09-18T08:02:35.224+05:30","updated":"2026-11-27T10:11:05.914+05:30","dg-note-properties":{"tags":["flashcards"]}}
 ---
 
 

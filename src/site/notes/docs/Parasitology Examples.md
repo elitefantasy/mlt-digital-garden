@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-10-17T09:23:03.180+05:30","updated":"2026-12-08T19:21:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-12-09T07:03:04.478+05:30","updated":"2026-12-08T19:21:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
 ---
 
 

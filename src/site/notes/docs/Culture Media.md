@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/culture-media/","tags":["flashcards"],"created":"2026-11-17T19:15:35.280+05:30","updated":"2026-11-16T10:58:02.000+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Microbiology"]}}
+{"dg-publish":true,"permalink":"/docs/culture-media/","tags":["flashcards"],"created":"2026-10-14T08:54:12.472+05:30","updated":"2026-11-16T10:58:01.251+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Microbiology"]}}
 ---
 
 

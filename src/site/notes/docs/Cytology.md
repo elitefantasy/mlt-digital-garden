@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/cytology/","created":"2026-11-25T20:35:42.760+05:30","updated":"2026-11-25T20:46:32.000+05:30","dg-note-properties":{"Sem4Sub":["Histology"]}}
+{"dg-publish":true,"permalink":"/docs/cytology/","created":"2026-11-27T09:05:58.918+05:30","updated":"2026-11-25T20:46:32.000+05:30","dg-note-properties":{"Sem4Sub":["Histology"]}}
 ---
 
 - study of cell, there structure , function, chemistry and pathology

@@ -1,28 +1,25 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-11-24T18:14:38.960+05:30","updated":"2026-12-08T21:11:04.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
+{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-12-10T09:15:48.043+05:30","updated":"2026-12-09T20:58:46.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
 ---
 
 
 <- [[docs/Mycology\|Mycology]]
 
 
+## TOC
+
 - [[docs/Pathogenic classification  of mycoses#1. Superficial Mycoses\|1. Superficial Mycoses]]
 	- [[docs/Pathogenic classification  of mycoses#1. Superficial Mycoses\|A. Skin Infection]]
 		- [[docs/Pathogenic classification  of mycoses#A. Skin Infection\|Malasezia furfur / tinea Versicolor]]
 	- [[docs/Pathogenic classification  of mycoses#1. Superficial Mycoses\|B. Infection of Hair ( piedra )]]
 - [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2. Cutaneous Mycoses]]
-	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.1\. Introduction to Cutaneous Mycoses]]
-	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.2\. Clinical Types of Dermatophytosis]]
-		- [[docs/Pathogenic classification  of mycoses#2.2\. Clinical Types of Dermatophytosis\|A. Tinea Pedis]]
-		- [[docs/Pathogenic classification  of mycoses#2.2\. Clinical Types of Dermatophytosis\|B. Tinea Cruris]]
-		- [[docs/Pathogenic classification  of mycoses#2.2\. Clinical Types of Dermatophytosis\|C. Tinea Unguium]]
-		- [[docs/Pathogenic classification  of mycoses#2.2\. Clinical Types of Dermatophytosis\|D. Tinea Corporis]]
-		- [[docs/Pathogenic classification  of mycoses#2.2\. Clinical Types of Dermatophytosis\|E. Tinea Capitis -> hair ka infection / scalp infection]]
-	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|exam ready points on Lab Diagnosis of Dermatophytes]]
-	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.3\. Laboratory Diagnosis of Dermatophytosis]]
+	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.1. Clinical Types of Dermatophytosis]]
+	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.2. General Laboratory Diagnosis (Workflow)]]
+	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.3. Key Species & Integrated Lab Diagnosis]]
 	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.6\. Pathogenesis & Mechanism of Infection]]
 	- [[docs/Pathogenic classification  of mycoses#2. Cutaneous Mycoses\|2.7\. Host Immune Response]]
 - [[docs/Pathogenic classification  of mycoses#3. Subcutaneous Mycoses\|3. Subcutaneous Mycoses]]
+	- [[docs/Pathogenic classification  of mycoses#3. Subcutaneous Mycoses\|3.2. Risk Factors and etiology]]
 	- [[docs/Pathogenic classification  of mycoses#3. Subcutaneous Mycoses\|3.4. Classification & General Characteristics]]
 		- [[docs/Pathogenic classification  of mycoses#3.4. Classification & General Characteristics\|Mycetoma / madura foot]]
 		- [[docs/Pathogenic classification  of mycoses#3.4. Classification & General Characteristics\|Chromablastomycosis]]
@@ -35,8 +32,75 @@
 	- [[docs/Pathogenic classification  of mycoses#5. Opportunistic Mycoses\|5.1 Candida albicans]]
 	- [[docs/Pathogenic classification  of mycoses#5. Opportunistic Mycoses\|5.2 Cryptococcus neoformans]]
 	- [[docs/Pathogenic classification  of mycoses#5. Opportunistic Mycoses\|5.3 Aspergillus Species]]
-	- 5.4 [[docs/Pathogenic classification  of mycoses#_Rhizopus_ and _Mucor_ (Mucormycosis)\|#_Rhizopus_ and _Mucor_ (Mucormycosis)]]
+	- [[docs/Pathogenic classification  of mycoses#5.4 Rhizopus and Mucor (Mucormycosis)\|#5.4 Rhizopus and Mucor (Mucormycosis)]]
+	- [[docs/Pathogenic classification  of mycoses#5.5 Histoplasma capsulatum\|#5.5 Histoplasma capsulatum]]
 
+## Pathogenic Classification of Mycoses — Bullet-Point Mindmap
+
+- **1. Superficial Mycoses** _(outermost keratinized stratum corneum & hair; non-inflammatory)_
+    - **Skin Infections**
+        - **Tinea Versicolor (Pityriasis Versicolor)** / Seborrheic Dermatitis / Folliculitis
+            - _Malassezia furfur_
+        - **Tinea Nigra**
+            - _Hortaea werneckii_
+    - **Hair Infections (Piedra)**
+        - **Black Piedra**
+            - _Piedraia hortae_
+        - **White Piedra**
+            - _Trichosporon beigelii_
+- **2. Cutaneous Mycoses (Dermatophytosis / Tinea)** _(keratinophilic fungi invading skin, hair, & nails)_
+    - _**Trichophyton**_ _(infects skin, hair, & nails)_
+    - _**Microsporum**_ _(infects skin & hair)_
+        - _Microsporum canis_ (tinea corporis, tinea capitis — ectothrix)
+        - _Microsporum audouinii_ (tinea capitis — ectothrix)
+    - _**Epidermophyton**_ _(infects skin & nails only — no hair)_
+        - _Epidermophyton floccosum_ (tinea pedis, tinea cruris)
+- **3. Subcutaneous Mycoses** _(deep dermis, subcutis, fascia, & bone via traumatic inoculation)_
+    - **Sporotrichosis ("Rose Gardener's Disease")**
+        - _Sporothrix schenckii_
+        - _Sporothrix brasiliensis_ (zoonotic cat scratch/bite transmission)
+    - **Chromoblastomycosis** _(dematiaceous fungi; sclerotic/Medlar bodies)_
+    - **Eumycetoma (True Fungal Mycetoma / "Madura Foot")**
+        - **Black-Grain Eumycetoma:** _Madurella mycetomatis_, _Trematosphaeria grisea_, _Exophiala jeanselmei_, _Curvularia geniculata_
+        - **White-Grain Eumycetoma:** _Pseudallescheria boydii_, _Aspergillus nidulans_, _Acremonium falciforme_, _Fusarium_ spp.
+    - **Phaeohyphomycosis** _(dematiaceous fungi without sclerotic bodies or grains)_
+    - **Lobomycosis**
+        - _Lacazia loboi_
+    - **Rhinosporidiosis**
+        - _Rhinosporidium seeberi_
+    - **Subcutaneous Zygomycosis**
+        - **Entomophthoromycosis:** _Basidiobolus ranarum_, _Conidiobolus coronatus_
+        - **Subcutaneous Mucormycosis:** _Rhizopus arrhizus_, _Mucor_ spp., _Lichtheimia_ spp.
+- **4. Systemic Mycoses (Deep Mycoses)** _(acquired via spore inhalation)_
+    - **True Pathogens (Dimorphic Fungi)** _(infect both healthy & immunocompromised hosts)_
+        - _Histoplasma capsulatum_ (Histoplasmosis)
+        - _Blastomyces dermatitidis_ (Blastomycosis)
+        - _Coccidioides immitis_ (Coccidioidomycosis)
+        - _Paracoccidioides_ (Paracoccidioidomycosis)
+    - **Opportunistic Pathogens** _(cross-listed under systemic deep infections)_
+        - _Cryptococcus neoformans_, _Cryptococcus gattii_
+        - _Aspergillus_ spp. (_A. fumigatus_, _A. niger_, _A. flavus_, _A. nidulans_)
+        - _Candida_ spp. (_C. albicans_, _C. glabrata_)
+- **5. Opportunistic Mycoses** _(severe disease primarily in immunocompromised hosts)_
+    - **Candidiasis**
+        - _Candida albicans_
+        - _Candida glabrata_
+    - **Cryptococcosis**
+        - _Cryptococcus neoformans_ (most pathogenic)
+        - _Cryptococcus gattii_
+        - _Cryptococcus albidus_
+        - _Cryptococcus laurentii_
+        - _Cryptococcus uniguttulatus_
+    - **Aspergillosis**
+        - _Aspergillus fumigatus_
+        - _Aspergillus flavus_
+        - _Aspergillus niger_
+        - _Aspergillus terreus_
+        - _Aspergillus nidulans_
+        - _Aspergillus clavans_ (_A. clavatus_)
+    - **Mucormycosis (Zygomycetes / Mucorales)**
+        - _Rhizopus_ spp.: _Rhizopus arrhizus_ (formerly _R. oryzae_), _Rhizopus microsporus_, _Rhizopus homothallic_, _Rhizopus delemar_, _Rhizopus stolonifer_
+        - _Mucor_ spp.: _Mucor circinelloides_, _Mucor_ spp.
 
 
 # 1. Superficial Mycoses
@@ -171,20 +235,14 @@ i) **Black Piedra : Piedra hortae**
 - Produces blastoconidia , arthroconidia  
 - Diagnosis: clinical examination , koh mount, wood lamp, culture  
 
-
 # 2. Cutaneous Mycoses
-  * Infect skin hair and nail   
-  * Example is dermatophytes : trichophyton , microsporum , epidermophyton  
-  * Disease : ringworm(taenia), athletes foot  
+* **Definition:** Fungal infections invading keratinized tissues (**skin, hair, nails**) via the **keratinase** enzyme (**keratinophilic**).
+* **Terminology:** Ringworm or **Tinea**.
+* **Genera:** *Trichophyton* (skin, hair, nails), *Microsporum* (skin, hair), *Epidermophyton* (skin, nails — **no hair**).
 
-## 2.1\. Introduction to Cutaneous Mycoses
--   **Definition:** Fungal infections that extend deeper into the epidermis, invade keratinized tissues (skin, hair, and nails), and cause disease.
--   **Terminology:** Also referred to as **ringworm** or **tinea**.
--   **Dermatophytes:** The causative fungi are termed dermatophytes.
-    -   They are **keratinophilic** ("keratin loving").
-    -   They digest keratin found in the skin, nails, and hair using the **keratinase enzyme**.
+---
 
-## 2.2\. Clinical Types of Dermatophytosis
+## 2.1. Clinical Types of Dermatophytosis
 Tinea capitis - ==1;;scalp==
 Tinea faciei - ==1;;face==
 Tinea corporis - ==1;;body==
@@ -195,169 +253,48 @@ Tinea barbae - ==1;;beard==
 Tinea unguium/onychomycosis - ==1;;nails==
 <!--SR:!2026-10-19,2,190-->
 
-### A. Tinea Pedis
--   **Common Name:** Athlete’s foot.
--   **Definition:** infection of foot
--   **Symptoms:**
-    -   Itching or burning sensation on the skin of the foot
-    -   Peeling or flaking skin
-    -   Dry skin
-    -   Blisters or thick patches of dry red skin
--   **Causative Organisms:** _Trichophyton rubrum_, _Trichophyton mentagrophytes_, _Epidermophyton floccosum_
--  **Tinea Pedis Patterns:** Presents in three specific patterns: _Interdigital_ (between toes), _Moccasin_ (diffuse plantar distribution), and _Vesiculobullous_.
+### Major Syndromes
+* **Tinea Pedis (Athlete’s foot):** Foot infection; itching, burning, peeling, blisters.
+	* *Patterns:* **Interdigital** (between toes), **Moccasin** (diffuse plantar), **Vesiculobullous**.
+  * *Agents:* *T. rubrum*, *T. mentagrophytes*, *E. floccosum*.
+* **Tinea Cruris (Jock itch):** Groin, upper/inner thighs, male genitalia (common in adult men); red/pink ring-shaped rash, dry skin, small blisters.
+  * *Agents:* *T. rubrum*, *E. floccosum*.
+* **Tinea Unguium (Onychomycosis):** Nail infection; thick, discolored, brittle, distorted nails.
+  * *Pathogenesis:* Inoculation -> distal/lateral entry -> nail bed/plate colonization -> keratin degradation -> subungual hyperkeratosis -> thickening/dystrophy.
+  * *Agents:* *T. rubrum*, *T. interdigitale*.
+* **Tinea Corporis:** Non-hairy skin (trunk/limbs); **annular plaques** with central clearing and active leading scale (may coalesce).
+  * *Agents:* *M. canis* (frequent human cause), *T. rubrum*.
+* **Tinea Capitis (Scalp ringworm):** Scalp and hair infection (common in **children**); alopecia, dry scaly patches, erythema, itching.
+  * *Pathogenesis:* Stratum corneum invasion -> downward growth into hair follicle/shaft -> cuticle penetration.
+  * *Agents:* *T. tonsurans* (most common in US), *T. soudanense*, *T. schoenleinii*, *M. audouinii*, *M. canis*.
+  * *Scalp Variants:*
+    * **Kerion:** Boggy, raised, pus-filled, soft inflammatory mass.
+    * **Favus:** Yellow cup-like crusts (**scutula**); caused by *T. schoenleinii*.
+    * **Ectothrix:** Arthrospores *outside* hair shaft (*M. canis*, *M. audouinii*).
+    * **Endothrix:** Arthrospores *inside* hair shaft; "black dot" tinea capitis (*T. tonsurans*, *T. violaceum*).
 
-### B. Tinea Cruris
--   **Common Name:** Jock itch.
--   **Definition:** infection of groin area
--   **Occurrence:** Most commonly observed in adult men.
--   **Primary Sites:** Groin region, inner and upper thighs, and male genitalia.
--   **Symptoms:**
-    -   Red or pink ring-shaped rash
-    -   Dry and roughened skin
-    -   Small blister formation
--   **Most Common Causes:**
-    -   _Trichophyton rubrum_
-    -   _Epidermophyton floccosum_
+### Other Localized Forms
+* **Tinea Barbae:** Beard and moustache area.
+* **Tinea Faciei:** Non-bearded areas of the face.
+* **Tinea Manuum:** Palmar aspect of hands.
+* **Tinea Imbricata:** Widespread concentric, overlapping rings of scaly lesions.
 
-### C. Tinea Unguium
--   **Common Name:** Onychomycosis.
--   **Definition:** Fungal infection of the nails (e.g., toenails).
-- **features**: nail thick, discoloration, brittle, distortion
-- **pathogenesis**: Fungal inoculation -> Entry through distal/lateral nail -> Colonization of nail bed/plate -> Keratin degradation -> Subungual hyperkeratosis -> Nail thickening and dystrophy
--   **Common Causative Agents:**
-    -   _Trichophyton rubrum_
-    -   _Trichophyton interdigitale_
+---
 
-### D. Tinea Corporis
--   **Definition:** infection of non hairy skin ( trunk and limbs)
--   **Clinical Presentation:**
-    -   **Annular plaques** with central clearing, leading scale, and a ring-shaped appearance.
-    -   Mainly occurs on the trunk and limbs.
-    -   Lesions may be single or multiple, of varying sizes, and may coalesce.
--   **Causative Organisms:**
-    -   _Microsporum canis_ (a frequent cause of human infection).
-    -   Micro-morphology of _Microsporum canis_: Spindle-shaped, thick-walled macroconidia with more than 6 cells, along with few pyriform to claviform microconidia.
+## 2.2. General Laboratory Diagnosis (Workflow)
+1. **Wood’s Lamp Screening (UV 365 nm):** Apple-green fluorescence for *Microsporum* species (tinea capitis).
+2. **Specimen Collection:**
+	* **Skin:** Clean with 70% alcohol -> dry -> scrape **active scaly margin** (maximum fungal growth) with sterile scalpel.
+	* **Hair:** Pluck infected hair/broken stubs with forceps + scalp scales (+ pus if kerion).
+	* **Nail:** Clean surface -> clip affected nail + scrape **subungual debris**.
+3. **Direct Microscopy (KOH Prep):** Specimen + **10–20% KOH** (digests host keratin), gentle warm, wait 10–15 min -> examine under 10×/40× for **hyaline branching septate hyphae**, arthroconidia, and ectothrix/endothrix hair invasion.
+4. **Culture & LPCB Mount:**
+	* **Media:** **Sabouraud Dextrose Agar (SDA)** (pH 5.6, peptone + dextrose) at **25–30°C for 1–3 weeks**.
+	* **LPCB (Lactophenol Cotton Blue) / Slide Culture:** Tease colony (or use slide culture to preserve intact conidial architecture) to identify septate hyphae, microconidia, and macroconidia.
+5. **Histopathology & Molecular:**
+	* **Stains:** **PAS** (Periodic acid-Schiff) and **GMS** (Gomori methenamine silver) -> septate hyphae in stratum corneum, hair, or nail.
+	* **Molecular:** PCR / species-specific PCR / sequencing for rapid, high-specificity ID of difficult isolates.
 
-### E. Tinea Capitis -> hair ka infection / scalp infection
--   **Common Name:** Scalp ringworm.
--   **Definition:** Fungal infection of the scalp involving both the skin and hair.
--   **Pathogenesis:** Infection begins after the fungus invades the keratinised stratum corneum of the scalp, grows downwards into the hair follicle and hair shaft, and penetrates the hair cuticle.
-- common in **children**
--   **Clinical Symptoms:** Hair loss(alopecia), dry scaly areas, redness, and itching.
--   **Causative Agents:**
-    -   _Trichophyton tonsurans_: An anthropophilic dermatophyte; most common cause in the United States.
-    -   Other anthropophilic causes include _Trichophyton soudanense_, _Trichophyton schoenleinii_, and _Microsporum audouinii_.
-
-
-**Scalp infection types**
-**Kerion**: boggy(raised) lesions on scalp, pus filled, soft 
-**Favus**: yellow cup like crust(scutula) ; _Trichophyton schoenleinii_.
-**Ectothrix**: arthrospore formation occurs on surface of hair shaft _Examples:_ _Trichophyton tonsurans_, _Trichophyton violaceum_ (associated with "black dot" tinea capitis).
-**Endothrix**:- Arthrospore formation occurs within the hair completely filling hair shaft. _Example:_ _Microsporum canis_.
-
-### Tinea Barbae: 
-Fungal infection localized to the **beard** and moustache area of the face.
-
-### Tinea Faciei: 
-Fungal infection localized to the **non-bearded areas of the face.**
-### Tinea Manuum: 
-Dermatophyte infection involving the **palmar** aspect of the hands.
-### Tinea Imbricata: 
-Characterized by **widespread concentric**, overlapping rings of scaly lesions on the skin.
-
-
-## exam ready points on Lab Diagnosis of Dermatophytes
-
-| Dermatophyte | Key Microscopic Feature | Key Cultural Feature | Characteristic Identifier |
-|---|---|---|---|
-| **T. rubrum** | Numerous pyriform microconidia along hyphae; few pencil-shaped macroconidia | White-to-cream colony with **red/wine-red reverse** | **Red reverse** on culture |
-| **T. mentagrophytes** | Numerous microconidia in **clusters**; spiral hyphae; some macroconidia | White-to-cream, may develop yellowish-brown reverse | **Spiral hyphae** + cluster microconidia |
-| **M. canis** | Few microconidia; **numerous thick-walled spindle-shaped macroconidia** (>6 cells) | White-to-yellowish fluffy colony with yellow pigment | **Green fluorescence** under Wood's lamp + spindle macroconidia |
-| **E. floccosum** | **Microconidia absent** | Slow-growing khaki/olive to yellowish colony | **No microconidia** + club-shaped macroconidia (2-5 cells) |
-
- Mnemonics & Key Pearls
-- **T. rubrum** → "Reverse is **red**" (urease-negative)
-- **T. mentagrophytes** → "Clusters + **spirals**" (urease-positive)
-- **M. canis** → "Fluorescent green + **spindle**" (zoophilic, strong inflammation)
-- **E. floccosum** → "No **micro**" (only skin/nails, no hair invasion)
-
-
- Quick Diagnosis by Specimen Type
-- **KOH prep**: Look for hyaline branching septate hyphae; add 10–20% KOH, warm 10–15 min
-- **Culture (SDA, 25–30°C, 1–3 weeks)**: Observe colony texture, pigment, and reverse color
-- **LPCB mount**: Identify microconidia/macroconidia shape for species-level ID
-- **Wood's lamp**: M. canis → apple-green fluorescence (tinea capitis screening)
-- **Urease test**: T. mentagrophytes → positive; T. rubrum → negative
-
-
-## 2.3\. Laboratory Diagnosis of Dermatophytosis
-### Specimen Collection
-**A. Skin Infection (Tinea corporis, cruris, pedis)**
-Procedure:
-- Clean lesion with 70% alcohol 
-- Allow to dry 
-- Scrape from active margin (red scaly border) 
-- Use sterile scalpel blade 
-- Collect epidermal scales 
-- Why active margin? Because fungal growth is maximum there.
-
-**B. Hair Infection (Tinea capitis)** 
-- Pluck infected hair with sterile forceps 
-- Collect broken hair stubs 
-- Collect scalp scales 
-- If kerion present → collect pus material
-
-**C. Nail Infection (Tinea unguium)** 
-- Clean nail surface 
-- Clip affected nail 
-- Scrape subungual debris 
-- Collect discolored brittle area
-
-
-
-### KOH Preparation Protocol
-1.  Place the clinical specimen on a clean glass slide.
-2.  Add 1–2 drops of **10–20% KOH** (which digests background host keratin while leaving fungal cell walls intact).
-3.  Apply a coverslip, gently warm/heat (optional), and allow to stand for 10–15 minutes.
-4.  Examine systematically under 10× and 40× objectives for hyaline branching septate hyphae, arthroconidia, and hair invasion patterns.
-
-### Wood Lamps
-- UV light (365 nm) 
-- Some species fluoresce green Example: 
-	- Some Microsporum species → Apple green fluorescence
-- Used mainly in: Tinea capitis screening
-
-### Culture Media & Conditions
--   **Sabouraud Dextrose Agar (SDA):** Maintained at an acidic **pH of 5.6**; formulated with peptone and dextrose.
--   **Incubation Parameters:** Incubate at **25–30°C** for **1–3 weeks**; inspect weekly for colony texture and reverse pigmentation.
--   **Slide Culture Technique:** Used to preserve the intact natural architecture and arrangement of conidia for clear microscopic evaluation.
--   **Lactophenol Cotton Blue (LPCB) Mount:** Prepared by teasing fungal colonies to visualize specific microconidia, macroconidia, and specialized hyphae.
-
-### LPCB
-LPCB is used to study fungal morphology from culture. It helps visualize: Septate hyphae Microconidia Macroconidia Conidiogenous structures
-
-Basic principle Fungal colony -> Small amount of growth -> LPCB -> Microscopic examination -> Conidial morphology -> Species identification
-
-### Microscopic identification
-
-| Dermatophyte      | Microconidi        | Macroconidia             | Important clue     |
-| ----------------- | ------------------ | ------------------------ | ------------------ |
-| T. rubrum         | Numerous, pyriform | Few, pencil-shaped       | Red reverse        |
-| Т. mentagrophytes | Numerous           | Few                      | Spiral hyphae      |
-| M. canis          | Few                | Numerous, spindle-shaped | Green fluorescence |
-| E. floccosum      | Absent             | Numerous, club-shaped    | No microconidia    |
-
-### Histopathological Examination
-Histopathology can demonstrate fungal elements in tissue. 
-
-**Common stains:** 
-PAS-Periodic acid-Schiff 
-GMS -Gomori methenamine silver 
-
-**Findings** 
-Septate fungal hyphae in stratum corneum 
-Fungal elements in hair 
-Fungal elements within infected nail material
 
 ### Hair Perforation Test
 **Principle** 
@@ -400,6 +337,16 @@ Sequencing-based methods
 Rapid identification
 Higher specificity
 Useful for difficult-to-identify isolates
+
+## 2.3. Key Species & Integrated Lab Diagnosis
+
+| Species                           | Macroconidia                                              | Microconidia & Hyphae                                  | Culture (SDA)                              | Special Tests & Pearls                                                                                                                                                                            |
+| :-------------------------------- | :-------------------------------------------------------- | :----------------------------------------------------- | :----------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ***Trichophyton rubrum***         | Few, **pencil-shaped**                                    | Numerous, **pyriform** along hyphae                    | White-cream surface; **wine-red reverse**  | **Urease: Negative**<br>**Hair perforation: Negative**<br>Pearl: *"Reverse is red"*                                                                                                               |
+| ***Trichophyton mentagrophytes*** | Few, cigar-shaped                                         | Numerous in **grape-like clusters**; **spiral hyphae** | White-cream; yellowish-brown reverse       | **Urease: Positive** (urea -> ammonia -> pH ↑)<br>**Hair perforation: Positive** (wedge-shaped perforations in sterile hair + yeast extract at 25–28°C, 2–4 wks)<br>Pearl: *"Clusters + spirals"* |
+| ***Microsporum canis***           | **Numerous**, thick-walled, **spindle-shaped** (>6 cells) | Few, pyriform/claviform                                | White-yellow fluffy; bright yellow reverse | **Wood's lamp: Apple-green fluorescence**<br>Zoophilic (strong inflammation)<br>Pearl: *"Fluorescent green + spindle"*                                                                            |
+| ***Epidermophyton floccosum***    | Numerous, **club-shaped** (2–5 cells) in clusters         | **ABSENT**                                             | Slow-growing khaki / olive-yellow          | Infects **only skin & nails** (no hair)<br>Pearl: *"No micro"*                                                                                                                                    |
+
 
 ## 2.6\. Pathogenesis & Mechanism of Infection
 entry into host through contact(fungal element), trauma etc
@@ -884,7 +831,7 @@ On catheters, dentures, and other surfaces, _C. albicans_ may form a biofilm thr
 
 ---
 ## 5.2 Cryptococcus neoformans
-[[docs/Pathogenic classification  of mycoses#Table of Content\|Pathogenic classification  of mycoses#Table of Content]]
+[[docs/Pathogenic classification  of mycoses#TOC\|#TOC]]
 - basidiomycete
 - reprodution
 	- sexual reproduction forming dikaryotic hyphae and basidiospore, **Club shaped** basidium
@@ -955,7 +902,7 @@ CNS Infection
 	- Matrix Assisted Laser Desoption / ionization Time of flight mass Spectrometry
 
 ## 5.3 Aspergillus Species
-[[docs/Pathogenic classification  of mycoses#Table of Content\|Pathogenic classification  of mycoses#Table of Content]]
+[[docs/Pathogenic classification  of mycoses#TOC\|#TOC]]
 ![Pasted image 20261208203543.png\|302](/img/user/Attachments/Pasted%20image%2020261208203543.png)
 ### Intro
 - soil, saprophytic
@@ -1099,8 +1046,8 @@ Because blood and sputum cultures can be negative or slow in deep-seated disease
 - **Prophylaxis for High-Risk Patients:** Preventive measures include **prophylactic low-dose Amphotericin B or Itraconazole** for persons at risk of invasive disease.
 - **Exposure Avoidance and BMT Unit Controls:** Persons at risk of allergic infection and invasive aspergillosis should avoid exposure to _Aspergillus_ conidial spores. **Bone-marrow transplant (BMT) units** require **filtered air-conditioning systems**, **monitored airborne contamination**, **reduced patient visits**, and **patient isolation measures** to minimize exposure to _Aspergillus_ conidia and molds.
 
-## Rhizopus and Mucor (Mucormycosis)
-
+## 5.4 Rhizopus and Mucor (Mucormycosis)
+[[docs/Pathogenic classification  of mycoses#TOC\|#TOC]]
 _Rhizopus_ and _Mucor_ are rapidly growing, filamentous molds belonging to the order **Mucorales** (class **Zygomycetes**, phylum **Mucoromycota**). Although they live harmlessly in nature as saprophytes on soil, bread, and decaying organic matter, they are among the most aggressive opportunistic fungal pathogens in humans, causing **mucormycosis**. 
 * * *
 
@@ -1306,3 +1253,175 @@ Successful management depends on early diagnosis and the simultaneous execution 
 - **Key Virulence & DKA Links**: **Rhizoferrin** (siderophore), **FTR1** (iron permease), **ketone reductase** (thrives in DKA), **CotH3–GRP78** (nasal invasion in DKA), **CotH7–Integrin** $\alpha3\beta1$**/EGFR** (lung invasion), and **deferoxamine** (xenosiderophore).
 - **First-Line Drug**: **Liposomal amphotericin B** (with **isavuconazole** or **posaconazole** as alternatives/salvage), paired with **surgical debridement** and **DKA/immunosuppression reversal**.
 
+## 5.5 Histoplasma capsulatum
+[[docs/Pathogenic classification  of mycoses#TOC\|#TOC]]
+
+_Histoplasma capsulatum_ is a **thermally dimorphic, true systemic fungal pathogen** that causes **histoplasmosis**, primarily affecting the lungs and capable of disseminating through the reticuloendothelial system. 
+
+### 1. Identity, Taxonomy, and Varieties
+
+| Attribute            | Exam-Ready Detail                                                                                                                       |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| **Kingdom / Phylum** | Fungi / **Ascomycota** (Class: Eurotiomycetes, Order: Onygenales, Family: Ajellomycetaceae)                                             |
+| **Pathogenic Class** | **True systemic pathogen** (infects both immunocompetent and immunocompromised hosts)                                                   |
+| **Primary Target**   | **Respiratory system (lungs)**; disseminates via **reticuloendothelial system**                                                         |
+
+Three recognized varieties of _H. capsulatum_ cause distinct geographic and host-specific disease patterns:
+
+- _**H. capsulatum**_ **var.** _**capsulatum**_: Causes **American histoplasmosis** (classical systemic/pulmonary form).
+- _**H. capsulatum**_ **var.** _**duboisii**_: Causes **African histoplasmosis** (tropical Africa; mainly skin lesions that ulcerate, bone abscesses, and fatal liver/spleen dissemination).
+- _**H. capsulatum**_ **var.** _**farciminosum**_: **Horse pathogen**.
+
+### 2. Epidemiology, Habitat, and Transmission
+
+_Histoplasma_ thrives in nitrogen-rich soil and infects humans when contaminated dust is aerosolized.
+
+- **Endemic Regions**: Central and eastern United States (**Ohio and Mississippi River valleys**), Central and South America, Africa, and Asia (including **India**).
+- **Natural Habitat**: Soil heavily enriched with **bird droppings**  or **bat guano** — classic exposures include **caves, poultry houses, old buildings, bird roosting sites, and excavation/construction sites**.
+- **Bird vs. Bat Distinction**: **Birds are NOT infected** (their droppings only enrich the soil), whereas **bats CAN be infected** and actively excrete _H. capsulatum_ in their guano.
+- **Mode of Transmission**: **Inhalation of airborne microconidia** after disturbing contaminated soil. **Person-to-person transmission does NOT occur.**
+
+### 3. Thermal Dimorphism and Morphology
+
+_Histoplasma capsulatum_ is **thermally dimorphic**, switching between an environmental mould form and a tissue yeast form depending on temperature. 
+
+|   |   |   |
+|---|---|---|
+|Feature|Mould Form (**25–30°C** / Environmental)|Yeast Form (**35–37°C** / Human Tissue)|
+|**Where Found**|Soil / room-temperature culture|Human tissues / macrophages / 37°C culture|
+|**Key Structures**|**Septate hyphae** + two asexual spore types (microconidia & macroconidia)|**Small oval or round yeast cells (2–4 µm)**|
+|**Diagnostic / Budding Feature**|**Tuberculate macroconidia** (**8–15 µm**, thick-walled, spiny/fingerlike projections) — **diagnostic in lab**|**Narrow-based budding**; located **intracellularly inside macrophages**|
+|**Infective / Virulence Role**|**Microconidia** (**2–4 µm**, smooth-walled, round-to-pyriform on short conidiophores) — **infective particle**|Essential for establishing infection; survives inside phagolysosomes|
+
+**Critical Exam Pearl — The "Capsule" Trap:** Despite the name _capsulatum_, the yeast cell has **NO true capsule**. 
+
+#### Fungal Cell Wall & Virulence Components
+
+The fungal cell wall contains **chitin, glucans, mannoproteins**, and other structural polysaccharides, with three key virulence-associated components:
+
+- **Alpha-(1,3)-glucan**: Present in the **yeast phase** (virulence-associated).
+- **Beta-glucan**: Structural and virulence-associated cell wall component.
+- **Cell wall proteins**: Contribute to host interaction and virulence.
+
+### 4. Pathogenesis and Host Immune Response
+
+Infection follows a predictable sequence from spore inhalation to intracellular macrophage survival.
+
+#### Stepwise Entry & Thermal Conversion
+Establishing infection requires aerosolized spores to reach the alveoli and undergo temperature-dependent conversion into the tissue yeast phase:
+
+1. **Disturbance** of contaminated soil releases **airborne microconidia**.
+2. **Inhalation** delivers microconidia through the respiratory tract into the **alveoli**.
+3. **Thermal conversion** at **37°C** transforms microconidia into **yeast cells** (essential for pathogenicity).
+4. **Phagocytosis** by **alveolar macrophages** occurs, but the yeast survives and multiplies.
+
+#### Intracellular Survival & Dissemination
+Once engulfed, _H. capsulatum_ neutralizes macrophage defenses and uses immune cells as transport vehicles:
+
+- **Phagolysosome Survival**: Yeasts produce **alkaline substances (bicarbonate and ammonia)** that raise phagolysosomal pH and **inactivate degradative enzymes**.
+- **Nutrient Acquisition**: Yeasts acquire essential nutrients, including **iron**, and multiply by **budding inside macrophages**.
+- **Trojan-Horse Dissemination**: Infected monocytes and macrophages transport yeasts via **lymphatics and bloodstream** to the **reticuloendothelial system** — primarily **liver, spleen, bone marrow, lymph nodes, and adrenal glands**.
+
+#### Immune Response & Immunocompetent vs. Immunocompromised Outcomes
+
+Host cell-mediated immunity determines whether the infection is silently contained or progresses to life-threatening dissemination:
+
+- **Key Defense**: **Cell-mediated immunity (CMI)** — **CD4+ T lymphocytes** secrete **interferon-gamma (IFN-γ)**, activating macrophages to kill the fungus and form **granulomas** (which heal by **calcification**).
+- **Immunocompetent Host**: Usually asymptomatic; intense exposure (chicken house or bat cave) causes pneumonia. **Erythema Nodosum (EN)** signals active CMI and likely containment.
+- **Immunocompromised Host (e.g., AIDS, low CD4)**: Develops severe **disseminated histoplasmosis**; **ulcerated lesions on the tongue** are typical in AIDS patients.
+
+**Histoplasmin Skin Test Rule:** Uses mycelial extract; positive = **≥5 mm induration** at 2–3 weeks (stays positive for years). **NOT useful for diagnosis** (high false-positives from cross-reactivity, false-negatives in disseminated disease, and stimulates antibodies that confuse serology). Used **only for epidemiologic studies** (up to **90%** positive in endemic areas).
+
+### 5. Clinical Spectrum, Extrapulmonary Disease, and Complications
+
+Clinical presentation depends on **inoculum size, host immune status, age, underlying lung disease, and extent of dissemination**. The four major clinical syndromes are compared below.
+
+|   |   |   |
+|---|---|---|
+|Clinical Form|Typical Host|Key Clinical & Radiological Features|
+|**Asymptomatic**|Immunocompetent (low inoculum)|No symptoms; resolves spontaneously; incidental **calcified pulmonary nodules** and **calcified hilar lymph nodes** on chest X-ray|
+|**Acute Pulmonary**|Immunocompetent (higher inoculum)|Fever, chills, cough ("flu-like"), pneumonia, mediastinal lymphadenopathy; heals with **calcified lesions**|
+|**Chronic Pulmonary**|**Older adults** with injured lungs (**emphysema / COPD**)|Slowly progressive infiltrates, fibrosis, and **cavitary lesions (confused with Tuberculosis)**; complicated by **apical bullae** and **bronchopleural fistulas**|
+|**Progressive Disseminated**|**HIV/AIDS (low CD4)**, transplant recipients, **TNF-alpha inhibitors**, corticosteroids, infants|Severe systemic infection, persistent fever, weight loss, **bone marrow suppression**, multiorgan reticuloendothelial spread|
+
+When histoplasmosis disseminates beyond the lungs, organ-specific manifestations appear across multiple systems:
+
+|   |   |
+|---|---|
+|Organ / System|Extrapulmonary Manifestation|
+|**Liver & Spleen**|Hepatitis, **hepatomegaly**, **splenomegaly**|
+|**Bone Marrow**|**Pancytopenia** (bone marrow suppression)|
+|**Adrenal Glands**|**Adrenal insufficiency**|
+|**Central Nervous System (CNS)**|**Meningitis**|
+|**Gastrointestinal Tract**|Ulcers, abdominal pain|
+|**Skin & Mucosa**|Ulcers, nodules (e.g., **tongue ulcers in AIDS**)|
+
+- **Major Complications**: **Respiratory failure**, **fibrosing mediastinitis**, **mediastinal granuloma**, **pericarditis**, **adrenal insufficiency**, disseminated infection, meningitis, and **death** in untreated severe disseminated disease.
+
+### 6. Laboratory Diagnosis and Differential Diagnosis
+
+Accurate diagnosis relies on matching the clinical syndrome to the right specimen and combining microscopy, culture, antigen, and antibody tests.
+
+#### Specimen Selection by Clinical Form
+
+Collecting the right specimen for the suspected clinical presentation maximizes diagnostic yield:
+
+|   |   |
+|---|---|
+|Suspected Clinical Form|Preferred Specimen|
+|**Pulmonary histoplasmosis**|**Sputum, Bronchoalveolar Lavage (BAL)**|
+|**Disseminated infection**|**Blood, Bone marrow**|
+|**Lymph node involvement**|**Lymph node biopsy**|
+|**Skin lesions**|**Skin biopsy**|
+|**CNS infection**|**CSF**|
+
+#### Diagnostic Modalities
+
+Laboratory confirmation combines direct visualization, slow confirmatory culture, rapid antigen assays, serology, and molecular methods:
+
+- **Direct Microscopy (Tissue / Bone Marrow / Smears)**:
+    - **Stains**: **Giemsa**, **Wright**, **Gomori Methenamine Silver (GMS)** (fungi **black**), **Periodic Acid-Schiff (PAS)** (fungi **magenta/pink**), and **H&E**.
+    - **Findings**: **2–4 µm** small oval/round **intracellular yeast cells inside macrophages** with **narrow-based budding** and a **clear shrinkage halo (not a true capsule)**.
+- **Fungal Culture (Confirmatory)**:
+    - **Media**: **Sabouraud Dextrose Agar (SDA)**, Potato Dextrose Agar (PDA), or Mycosel agar.
+    - **Growth & Temperature**: Slow growth (**several weeks, up to 6–12 weeks**) at **25–30°C** (mould phase).
+    - **Colonies**: **White, cottony/fluffy obverse** with a **brownish reverse**.
+    - **LPCB Mount**: Shows **septate hyphae**, **microconidia**, and diagnostic **tuberculate/spiculated macroconidia**. Conversion to yeast phase at **37°C** confirms ID.
+- **Antigen Detection (Rapid & High-Yield in Immunocompromised)**:
+    - Detects _**Histoplasma**_ **galactomannan antigen** (and via radioimmunoassay) in **urine**, **serum**, and **BAL**.
+    - **Urine antigen** is especially useful in **disseminated disease**; **BAL antigen** aids **pulmonary disease**.
+- **Antibody Detection (Serology)**:
+    - **Complement Fixation (CF)**: An antibody titer of **1:32** with yeast-phase antigens is diagnostic; titers **rise in disseminated disease** and fall when inactive, but **cross-react with** _**Blastomyces**_.
+    - **Immunodiffusion (ID)**: Agar-gel assay forming **M band** (persists after infection) and **H band** (less common; supports **active or severe infection**). **ID is more specific but less sensitive than CF.**
+    - _Limitations_: Delayed antibody production, false-negatives in immunocompromised hosts, and interference from prior infection or skin testing.
+- **Molecular Diagnosis**: **PCR** detects _Histoplasma_ DNA in clinical specimens; **DNA probes** detect _Histoplasma_ RNA (availability/standardization vary).
+
+#### Differential Diagnosis
+
+_Histoplasma_ must be differentiated from **Blastomycosis** (_Blastomyces dermatitidis_ complex), **Coccidioidomycosis** (_Coccidioides_ spp.), **Cryptococcosis** (_Cryptococcus_ spp.), **Aspergillosis** (_Aspergillus_ spp.), and **Tuberculosis** (_Mycobacterium tuberculosis_).
+
+### 7. Treatment and Rapid Exam Checklist
+
+Treatment choice depends on disease severity and dissemination status.
+
+|   |   |
+|---|---|
+|Clinical Scenario|First-Line / Recommended Regimen|
+|**Acute symptomatic histoplasmosis**|**Itraconazole**|
+|**Severe acute pulmonary disease**|**Liposomal amphotericin B** (first-line), followed by **itraconazole**|
+|**Disseminated histoplasmosis**|**Intravenous amphotericin B**|
+
+#### 10-Point Rapid Exam Revision Checklist
+
+Use these ten high-yield anchors for last-minute review before exams:
+
+1. **Dimorphism**: **25–30°C** = Mould (septate hyphae + micro/macroconidia); **35–37°C** = **2–4 µm** intracellular yeast in macrophages.
+2. **Infective vs. Diagnostic Spore**: **Microconidia (2–4 µm)** = infective (inhaled); **Tuberculate macroconidia (8–15 µm)** = diagnostic in culture.
+3. **Capsule Trap**: Clear halo on smear = **shrinkage artifact, NOT a true capsule**.
+4. **Epidemiology**: **Ohio & Mississippi River valleys**; **bird droppings (starlings)** & **bat guano**; bats are infected, birds are not.
+5. **Intracellular Survival**: **Bicarbonate & ammonia** raise phagolysosome pH to inactivate enzymes.
+6. **Chronic Mimic**: Chronic cavitary histoplasmosis in **COPD/emphysema** mimics **Tuberculosis**.
+7. **AIDS Clue**: Severe disseminated disease with **tongue ulcers** and **pancytopenia**.
+8. **Best Antigen Test**: **Urine galactomannan antigen** in disseminated disease / immunocompromised patients.
+9. **Serology Rule**: **CF titer 1:32** (sensitive, cross-reacts with _Blastomyces_); **ID** shows **M & H bands** (more specific, less sensitive; **H band = active/severe**).
+10. **Skin Test**: Histoplasmin (**≥5 mm**) = **epidemiology only**, NOT for clinical diagnosis.

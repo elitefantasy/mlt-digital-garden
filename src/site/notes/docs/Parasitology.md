@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-11-02T19:26:56.490+05:30","updated":"2026-12-08T20:00:16.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-12-09T07:03:05.002+05:30","updated":"2026-12-08T20:00:16.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
 ---
 
 links
@@ -20,7 +20,7 @@ classification
 1. [[docs/protozoa\|protozoa]]
 	1. flagellated
 		1. intestinal:[[docs/protozoa#Flagellate Giardia Lambila \| Giardia Lambila]] , 
-		2. hemoflagellates: [[docs/Leishmania\|Leishmania]] , [[Trypanosoma\|Trypanosoma]]
+		2. hemoflagellates: [[Leishmania\|Leishmania]] , [[Trypanosoma\|Trypanosoma]]
 		3. genital : trichomonas vaginalis
 	2. amoebiod:[[docs/protozoa#Amoeba Entamoeba Histolytica \| E.Histolytica]]
 	3. ciliated: [[docs/protozoa#Ciliate Balantidium Coli\|Balantidium Coli]]
