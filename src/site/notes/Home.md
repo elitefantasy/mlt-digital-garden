@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-12-10T09:15:46.059+05:30","updated":"2026-12-09T18:42:12.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home/","tags":["gardenEntry"],"created":"2026-09-08T20:01:04.630+05:30","updated":"2026-12-15T19:46:54.000+05:30","dg-note-properties":{}}
 ---
 
 
@@ -27,6 +27,7 @@ A living repository of notes, clinical protocols, reference ranges, and laborato
 - [[docs/Enzymes\|Enzymes]]
 - [[docs/Chromatography\|Chromatography]]
 - [[docs/Electrophoresis\|Electrophoresis]]
+- [[docs/PCR\|PCR]]
 
 ### 2. Clinical Biochem and Microbiology
 - [[docs/Mycology\|Mycology]]
@@ -39,6 +40,7 @@ A living repository of notes, clinical protocols, reference ranges, and laborato
 ### 4. Immunology
 - [[docs/Anemia\|Anemia]]
 - [[docs/Leukemia\|Leukemia]]
+- [[docs/platelate and coagulation disorder\|platelate and coagulation disorder]]
 
 ### 5. Parasitology
 - [[docs/Parasitology\|Parasitology]]
