@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/blood-cell-count/","tags":["flashcards"],"created":"2026-10-14T08:54:00.232+05:30","updated":"2026-12-09T07:34:54.767+05:30","dg-note-properties":{"Subject":"haematology","tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/blood-cell-count/","tags":["flashcards"],"created":"2026-12-09T18:26:05.850+05:30","updated":"2026-12-15T21:07:28.000+05:30","dg-note-properties":{"Subject":"haematology","tags":["flashcards"]}}
 ---
 
 
@@ -89,65 +89,43 @@
 - **Calculation Formula:** Total RBC Count \= **N x 10,000** (where N \= cells counted in 5 squares).
 
 # 5. Platelate Count
-- RBC pipette or WBC pipette (Dacie & Lewis recommend the WBC pipette for a 1:20 dilution).
-- Preferred diluting fluid: ==**1% Ammonium Oxalate**.==
-<!--SR:!2026-10-28,35,270-->
+**fluids**
+- dacie : Trisodium citrate , Formalin , Distilled water
+- rees ecker fluid : Sodium citrate , Formalin, Brilliant cresyl blue, Distilled water
+- brecher cronkite fluid (1%amonium oxalate) , distill water
 
-Platelate count formula for neubar chamber
+**RBC pipette**: red bead, marking is 0.5, 1.0 , 101
 
-The platelet count in a Neubauer chamber is the number of platelets counted, multiplied by the dilution, then divided by the volume counted.
-
-**Platelets/µL = (N × dilution) ÷ (area counted in mm² × depth 0.1 mm)** [](https://hematology.mlsascp.com/manual.html)[1]
-
-N is the number of platelets counted. The same formula in WFH notation gives cells per litre as N × D/A × 10 × 10⁶, with D the dilution and A the area counted in mm² [](https://www1.wfh.org/publications/files/pdf-2555.pdf).[2]
-
-### Common worked versions
-
-The diluent is usually 1% ammonium oxalate. It lyses red cells and leaves the platelets visible [](https://www.medicine.uodiyala.edu.iq/uploads/AMA%20Files/Lectures/2/Physiology/Dr.%20Asmaa%20Abbass/Course%201/PlateletsCount2021.pdf).[3]
-
-- **1:20 dilution, 1 mm² counted (5 small squares):** Platelets/µL = N × 20 ÷ 0.1 = N × 200.
-- **1:100 dilution, 1 mm² counted (the central large square, 25 small squares):** Platelets/µL = N × 100 ÷ 0.1 = N × 1000 [](https://mltglobe.com/techniques/manual-platelet-count/).[4]
-- **1:200 dilution (RBC pipette), 5 small squares counted:** Platelets/mm³ = N × 2000 [](https://www.uoanbar.edu.iq/eStoreImages/Bank/29926.pdf).[5]
-- **1:20 dilution, 5 large (1×1 mm) squares counted:** Platelets/µL = total counted × 1000 [](https://www.labgoto.com/public/sops/manual-platelet-count-procedure).[6]
-
-### Small-square version
-
-Each small square (1/20 × 1/20 mm) has a volume of 0.00025 µL. Counting 80 small squares at a 1:200 dilution gives 230 platelets × 200 ÷ (80 × 0.00025 µL) = 230,000/µL, or 230 × 10⁹/L [](https://hemosurf.elearning.aum.iml.unibe.ch/hemosurf_demo/Demo_E/Lab/count_manual.htm).[7]
-
-The multiplier depends on your dilution and on how many squares you count. Work it out from the general formula for your own protocol.
-
-How to calculate the area counted in mm square
-
-The area counted is the number of squares you counted multiplied by the area of one square. The Neubauer chamber's central grid is 1 mm × 1 mm (1 mm²). It is divided into 25 medium squares, and each of those is divided into 16 small squares.
-
-### Square sizes
-
-| Square | Side | Area |
-|---|---|---|
-| Large square | 1 mm | 1 mm² |
-| Medium square (1/25 of a large square) | 0.2 mm | 0.04 mm² |
-| Small square (1/400 of a large square) | 0.05 mm | 0.0025 mm² |
-
-The platelet-counting guides use the same sizes. They treat the central large square as 1 mm² with a volume of 0.1 µL, which means a chamber depth of 0.1 mm [](https://mltglobe.com/techniques/manual-platelet-count/). The small-square worked example uses a volume of 0.00025 µL per small square [](https://hemosurf.elearning.aum.iml.unibe.ch/hemosurf_demo/Demo_E/Lab/count_manual.htm). That matches 0.0025 mm² × 0.1 mm depth.[1]
-
-### Calculating A
-
-**A = number of squares counted × area of one square**
-
-- Counting the 5 medium squares in the central large square gives 5 × 0.04 = 0.2 mm².
-- Counting the whole central large square (25 medium squares) gives 25 × 0.04 = 1 mm².
-- Counting 80 small squares gives 80 × 0.0025 = 0.2 mm². This is the same 0.2 mm² as the 5 medium squares, because 5 medium squares contain 80 small squares.
-- Counting 5 large (1×1 mm) squares gives 5 × 1 = 5 mm² [](https://www.labgoto.com/public/sops/manual-platelet-count-procedure).
-
-For both sides of the chamber, add the areas of both counts.
-
-Put this A into the formula: platelets/µL = (N × dilution) ÷ (A × 0.1).
-
-For example, with N = 230 platelets, a 1:200 dilution and A = 0.2 mm², platelets/µL = 230 × 200 ÷ (0.2 × 0.1) = 2,300,000. That is ten times too high, because the small-square example earlier used 80 squares of the RBC-sized grid. Check which grid your squares come from, since the small squares in that example correspond to 0.02 mm² rather than 0.2 mm². Recheck A against the grid you actually counted before you use the number.
+**dilution ratio** : Typically provides a **1:200** dilution (drawing blood to `0.5` and diluting fluid to `101`) or **1:100** (drawing to `1.0` and `101`), using fluids like Hayem's or Dacie's solution. 
 
 
+**Manula method procedure**
+1. draw blood upto 0.5 mark
+2. diluting fluid upto 101 mark
+3. mix
+4. discard 1st drop
+5. charge the chamber
 
-### Normal Reference Range
+**Calculation**
+**Platelets/µL = (N × dilution) ÷ (area counted in mm² × depth 0.1 mm)** 
+platelate = N x 200 / ( 1 x 0.1 ) =  N x 2000
+
+**for 1:200 dilution**
+dilution factor: final mixed volume / volume of blood draw = 100 / 0.5 = 200
+
+**for area calculation** 
+**RBC** : remember that rbc is counted inside the central square(1mm$^2$) and this square is divided into 25 medium square(5x5) therefore 1 medium square area is 1/5 x 1/5 = 0.04mm$^2$  and for RBC we calculate total 5 square (4+1) therefore
+total RBC area = 5 x 0.04 = 0.2mm$^2$
+
+**Platelate**: for this we calculate entire large central square thus 1mm x 1mm = 1mm$^2$
+
+## Automated platelate count
+**principle**
+1. Electrical Impedance (Coulter Principle) : Diluted blood is drawn through a tiny aperture between two electrodes carrying an electrical current. Because blood cells are poor conductors, each cell passing through disrupts the current and generates an electrical pulse. The **number of pulses** equals the cell count, while the **amplitude (height) of each pulse** is directly proportional to cell volume.
+2. Optical Light Scatter : Cells pass single-file through a focused **laser beam**. Detectors measure scattered light at multiple angles: **Forward-angle light scatter (FSC):** Reflects **cell size/volume**., **Side-angle light scatter (SSC):** Reflects **internal complexity and granularity** (platelet granules).
+
+
+# Normal Reference Range
 
 * **Total Leukocyte Count (Adults):** 4,000 to 11,000 cells/mm³.  
 	* *Newborns:* 10,000 \- 25,000 /mm³.  

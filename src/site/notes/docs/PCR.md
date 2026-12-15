@@ -1,23 +1,30 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-09-18T08:02:35.224+05:30","updated":"2026-11-27T10:11:05.914+05:30","dg-note-properties":{"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/pcr/","tags":["flashcards"],"created":"2026-12-03T19:07:07.630+05:30","updated":"2026-12-15T19:29:38.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
 ---
 
+<- [[docs/Electrophoresis\|Electrophoresis]]
 
+- it amplifies a specific segment of DNA million to billion of times in vitro
+- PCR developed by Kary Mullis
+- formula: initial number x 2$^n$ where n is number of copies
+- if 1 dna molecule undergoes 5 pcr cycles the number of dna copies produced will be ? : 32
+- instrument used to perform PCR is Thermal cycler.
 
-**Definition:**  **Polymerase Chain Reaction (PCR)** amplifies a specific target DNA sequence exponentially across **25–40 thermal cycles**
+![Pasted image 20261215192247.png\|587](/img/user/Attachments/Pasted%20image%2020261215192247.png)
 
 ### Principle
-
-PCR is based on **repeated cycles of DNA denaturation, primer annealing and extension**. A **thermostable DNA polymerase**, commonly **Taq DNA polymerase**, synthesizes new DNA strands using primers and nucleotides.
+- DNA Denaturation
+- primer annealing
+- DNA extension
 
 ### Components of PCR
 1. **Template DNA** – DNA containing the target sequence.
-2. **Forward and reverse primers** – define the target region.
-3. **Taq DNA polymerase** – thermostable enzyme that synthesizes DNA.
+2. **Forward and reverse primers** – define the target region. provide the starting point for DNA synthesis.
+3. **Taq DNA polymerase** – thermostable enzyme that synthesizes DNA. function is that it adds nucleotide to synthesize new DNA strand.
 4. **dNTPs** – dATP, dTTP, dGTP and dCTP; building blocks for DNA.
 5. **PCR buffer** – maintains suitable pH and ionic conditions.
 6. **Mg²⁺ ions (MgCl₂)** – required as a cofactor for DNA polymerase.
-7. **Nuclease-free water** – makes up the reaction volume.
+7. **Nuclease-free water** – makes up the reaction volume. 
 
 ### Steps of PCR
 ?
@@ -33,7 +40,7 @@ These three steps are repeated for approximately **25–40 cycles**, resulting i
 
 
 What happens in annealing 
-During annealing primer binds due to which DNA polymerase get access to exact starting point and free 3-OH group . Without primer binding taq polymerase can't synthesize new DNA strand 
+During annealing primer binds due to which DNA polymerase get access to exact starting point and **free 3-OH group** . Without primer binding taq polymerase can't synthesize new DNA strand 
 
 What happens in extension 
 In this step taq DNA polymerase binds to 3-OH end of annealed primer make new copy of complementary template dna to new dna strand 
@@ -50,6 +57,7 @@ During this 4 things happens :
 - DNA identification and forensic testing
 - Molecular research
 - Detection of specific pathogens when culture is difficult or slow
+
 ### Types of PCR
 
 |Type|Main use|
@@ -66,3 +74,4 @@ During this 4 things happens :
 - This reaction is called **reverse transcription**, and the resulting DNA is known as **complementary DNA (cDNA**
 - Reverse Transcriptase is naturally found in **retroviruses** (such as HIV) so they can convert their RNA into DNA inside a host cell
 - Scientists use it in techniques like **RT-PCR** (Reverse Transcription Polymerase Chain Reaction) to study gene expression and analyze RNA
+

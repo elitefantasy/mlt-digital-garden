@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/chromatography/","tags":["flashcards/sem4","sem4"],"created":"2026-10-25T07:54:18.024+05:30","updated":"2026-11-14T08:33:15.627+05:30","dg-note-properties":{"tags":["flashcards/sem4","sem4"],"Sem4Sub":["Biochemical-technique"]}}
+{"dg-publish":true,"permalink":"/docs/chromatography/","tags":["flashcards/sem4","sem4"],"created":"2026-11-17T19:15:35.330+05:30","updated":"2026-12-12T11:02:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4","sem4"],"Sem4Sub":["Biochemical-technique"]}}
 ---
 
 Linked : [[docs/Chromatography Multiple Choice Questions (MCQs)\|Chromatography Multiple Choice Questions (MCQs)]]
@@ -43,40 +43,66 @@ Every chromatographic system relies on the interaction between two distinct phas
 2. **Mobile phase** : gas chromatography , liquid , supercritical
 3. **Shape** : planar , column
 
-### Adsorption
-- principle: seperation based on adsorption to solid stationery phase
+### Adsorption chromatography
+- principle: seperation occurs due to different degree of adsorption of components in a mixture onto a solid stationary phase
 - Stationary phase : Solid adsorbent, e.g., silica gel, alumina
+- mobile phase: hexane, petroleum ether, ethylacetyate , dichloromethane
 - application : drug analysis , pigment separation
+- strong adsorption means slower movement
+- based on vanderwaals force , hydrogen bonding
 - Example : [[docs/Chromatography#Thin Layer Chromatography (TLC)\| TLC]], column chromatography
 
-### Partition
+Eluent : solvent that is introduced in chromatography
+Eluate: solution that comes out of column
+Elution: process of removing compounds from stationary phase using mobile phase
+
+### Partition chromatography
 - principle: Components distribute between two liquid phases according to partition coefficient , component distributed based on **solubility difference**
 - Stationary phase : Liquid film supported on solid support
 - application : amino acid seperation , clinical diagnostic
 
-1. **paper chromatography** : stationary phase is water in cellulose , mobile phase is liquid solvent , Rf Value(distance travelled by substance / distance travelled by solvent)
+1.  [[docs/Chromatography#Paper Chromatography\|#Paper Chromatography]] : stationary phase is water in cellulose , mobile phase is liquid solvent , Rf Value(distance travelled by substance / distance travelled by solvent)
 2. **Gas Liquid Chromatography** : seperate and analyze volatile compounds ; stationaery phase is liquid coated on solid support ; mobile phase is inert gas ; principle is that components vaporize and seperate based on different retention time ; application is analaysis of lipuid , driugs , vitamins , and volatile organic compiunds
 
-### Ion Exchange Chromatography
-- Separation by reversible electrostatic attraction between charged analytes and oppositely charged resin
-- Cation- or anion-exchange resin
-- Separation of amino acids, proteins, ions
+**Adsorption chromatography** and **partition chromatography** differ primarily in their **separation mechanism** and the **physical state of their stationary phase**.
 
-### Size-exclusion chromatography
-- Separation by molecular size; larger molecules elute first
-- Porous gel beads
-- Gel filtration, gel permeation chromatography
+|Feature|**Adsorption Chromatography**|**Partition Chromatography**|
+|:--|:--|:--|
+|**Separation Principle**|Differential **adsorption** of components onto a solid surface.|Differential **solubility/partitioning** of components between two phases according to their partition coefficient.|
+|**Intermolecular Basis**|Surface interactions such as van der Waals forces, hydrogen bonding, and dipole–dipole interactions.|Relative solubility and polarity differences between the stationary liquid and the mobile phase.|
+|**Stationary Phase**|A **solid adsorbent** (e.g., silica gel or alumina).|A **liquid film** held or coated on a solid support (e.g., water trapped in cellulose fibers).|
+|**Mobile Phase**|Liquid solvents (e.g., hexane, petroleum ether, ethyl acetate, dichloromethane).|A **liquid solvent** (e.g., in paper chromatography) or an **inert gas** (e.g., in gas-liquid chromatography).|
+|**Migration Rate**|Stronger adsorption to the solid surface results in slower movement.|Higher solubility in the mobile phase results in faster movement.|
+|**Key Examples**|Thin Layer Chromatography (TLC) and column chromatography.|Paper chromatography and Gas-Liquid Chromatography (GLC).|
+|**Common Applications**|Drug analysis, pigment separation, and separating lipids, steroids, and alkaloids.|Amino acid separation, clinical diagnostics, carbohydrate analysis, and volatile compound analysis via GLC.|
+
+
+### Ion Exchange Chromatography
+- Ion exchange chromatography (IEX, or ion chromatography) separates ions and polar molecules by their charge. It works on almost any charged molecule, including small inorganic anions, large proteins, nucleotides and amino acids
+- Charged molecules bind electrostatically to oppositely charged groups that are  attached to a solid matrix. The binding is reversible, so you can release the molecules by changing the ionic environment. 
+
+#### Types of exchangers
+- **Anion exchanger:** The stationary phase is positively charged and binds negatively charged analytes.
+- **Cation exchanger:** The stationary phase is negatively charged and binds positively charged analytes.
+
+### Gel Filtration / Size-exclusion chromatography
+- Gel filtration, also called size-exclusion chromatography (SEC), separates molecules by size
+- Molecules partition between a mobile phase and a stationary phase made of a porous matrix of defined porosity. The partitioning depends on molecular size. The column is packed with porous gel beads in equilibrium with a suitable buffer.
+- **Large molecules:** They are too big to enter the pores. They travel through the spaces between the beads and elute first
+#### Applications
+SEC is one of the most popular methods for determining protein size.
 
 ### Affinity chromatography
+- Affinity chromatography purifies a molecule by its specific, reversible binding to a ligand immobilized on a solid support.
 - Specific biological interaction between analyte and immobilized ligand
-- Ligand bound to matrix
+- **Affinity chromatography** catches one specific **target** molecule from a mix using a matching **ligand** (like a lock-and-key or magnet) glued tightly onto tiny stays-in-place **beads** (agarose or cellulose), while everything else washes right through.
 - Purification of antibodies, enzymes, receptors
 
 ### Types by shape
 
 #### 1. Planar chromatography
 1. **paper chromatography** : Filter paper acts as the stationary phase; useful for separating pigments, amino acids, and sugars
-2. [[docs/Chromatography#Thin Layer Chromatography (TLC)\|Chromatography#Thin Layer Chromatography (TLC)]]
+2. [[docs/Chromatography#Thin Layer Chromatography (TLC)\|Thin Layer Chromatography]]
 #### 2. Column chromatography
 - The stationary phase is packed in a vertical column, and the mobile phase flows through it by gravity or pressure. It includes ordinary *column chromatography, [[docs/Chromatography#HPLC\|#HPLC]] , ion-exchange chromatography, gel filtration, and affinity chromatography.* 
 
@@ -93,7 +119,7 @@ Key Steps in column chromatography
 ## Types of Chromatography
 
 ### Paper Chromatography
-- **Paper chromatography** is a type of **partition chromatography** in which the **stationary phase** is water held in the cellulose fibers of special filter paper, and the **mobile phase** is a solvent (or solvent mixture) that moves through the paper by **capillary action**.
+- **Paper chromatography** is a type of [[docs/Chromatography#Partition chromatography\|#Partition chromatography]] in which the **stationary phase** is water held in the cellulose fibers of special filter paper, and the **mobile phase** is a solvent (or solvent mixture) that moves through the paper by **capillary action**.
 
 #### Principle
 - Separation is based mainly on **differential partition** of components between:
@@ -169,13 +195,6 @@ Key Steps in column chromatography
 	- **Use:** separates complex mixtures where components have **similar Rf values** in a single solvent system (e.g., amino acid mixtures, metabolic extracts).
 
 
-#### 7) Factors affecting separation (high‑yield for MCQs/short notes)
-- **Nature of solvent system:** polarity, composition, ratio of solvents.
-- **Nature of stationary phase:** type of paper, thickness, water content, fiber structure.
-- **Amount of sample applied:** too much → tailing and poor resolution.
-- **Temperature:** affects solubility, evaporation, and Rf values.
-- **Saturation of chamber:** insufficient saturation → uneven solvent front, poor reproducibility.
-- **Distance of origin from solvent:** spot must not touch solvent directly.
 
 #### Applications (especially for medical/biochemistry exams)
 - **Amino acid analysis:**
@@ -192,24 +211,21 @@ Key Steps in column chromatography
 
 
 ### Thin Layer Chromatography (TLC)
-- **Thin Layer Chromatography (TLC)** is a **solid–liquid adsorption (or partition) chromatographic technique** in which a **thin layer of adsorbent** (e.g., silica gel or alumina) coated on a **glass, plastic, or aluminum plate** acts as the **stationary phase**, and a **liquid solvent (mobile phase)** moves through the layer by **capillary action** to separate mixture components.
+![Pasted image 20261212103700.png\|522](/img/user/Attachments/Pasted%20image%2020261212103700.png)
+- it is a type of [[docs/Chromatography#Adsorption chromatography\|#Adsorption chromatography]] , [[docs/Chromatography#1. Planar chromatography\|#1. Planar chromatography]]
+- in this thin layer of slilic gel or alumina(stationery) is coated on glass slide and mobile phase moves through it by capillary action 
 
 #### Principle
-- TLC works mainly on the principle of **adsorption** (sometimes combined with partition).
-- **Stationary phase:** polar solid adsorbent (commonly **silica gel, SiO₂**, or **alumina, Al₂O₃**) with surface –OH groups that form **hydrogen bonds**, **dipole–dipole**, and **van der Waals** interactions with analytes.
-- **Mobile phase:** organic solvent or solvent mixture (the **eluent**) that moves up the plate.
+- silica gel which is polar in nature has hydroxyl grouo -OH that forms hydrogen bond or vanderwal interaction with analyte 
+- and solvent mixture moves up tha plate using capillary action 
 - Components with:
     - **Stronger affinity for stationary phase** → more adsorbed → move **slower** → lower Rf.
     - **Stronger affinity for mobile phase** (more soluble, less polar) → move **faster** → higher Rf.
 
 #### Materials and setup
-- **TLC plates:**
-    - Glass/plastic/aluminum sheets coated with a thin, uniform layer of **silica gel G/GF₂₅₄**, **alumina**, or other adsorbents.
-    - “GF₂₅₄” indicates a **fluorescent indicator** for UV visualization.
-- **Mobile phase (eluent):**
-    - Chosen based on polarity of analytes (e.g., hexane–ethyl acetate, chloroform–methanol, toluene–acetone).
+- **TLC plates:** glass sheet coated with silica gel which has fluorescent indicator 
+- **Mobile phase (eluent):** chloroform methanol , toluene acetone, hexane ethyl acetate
 - **Developing chamber:**
-    - Closed jar/tank lined with filter paper and saturated with solvent vapour to ensure uniform movement.
 
 #### Procedure (step‑wise)
 1. **Select plate and solvent system** according to sample polarity.
@@ -225,11 +241,6 @@ Key Steps in column chromatography
     - **Iodine vapour** → brown spots (reversible).
     - Chemical reagents: **ninhydrin** (amino acids → purple), **anisaldehyde**, **vanillin–sulfuric acid**, **KMnO₄**, etc.
 10. **Measure distances** and calculate **Rf values**.
-
-#### Rf value (retention factor)
-- **Formula:**
-$$R_f = \frac{\text{Distance travelled by substance (from origin)}}{\text{Distance travelled by solvent front (from origin)}}$$
-
 
 #### Types of TLC (by development mode)
 - **Ascending TLC:** solvent moves **upwards** from bottom (most common).
@@ -253,6 +264,18 @@ $$R_f = \frac{\text{Distance travelled by substance (from origin)}}{\text{Distan
 - inborn error of metabolism (PKU)
 - purity of compound
 - seperate pigment , lipid, steroid, alkaloid
+
+
+| Feature                  | **Thin Layer Chromatography (TLC)**                                                                                                               | **Paper Chromatography**                                                                                                                                                                          |
+| :----------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Chromatography Type**  | **Adsorption chromatography**                                                                                                                     | **Partition chromatography**                                                                                                                                                                      |
+| **Separation Principle** | Differential **adsorption** onto a solid surface via hydrogen bonding and van der Waals interactions.                                             | Differential **partitioning (solubility)** between two liquid phases according to their partition coefficient.                                                                                    |
+| **Stationary Phase**     | A thin layer of **solid adsorbent**—such as **silica gel** or **alumina** (often with a fluorescent indicator)—coated on a glass sheet.           | **Water** held/trapped inside the **cellulose fibers** of special filter paper (e.g., Whatman filter paper).                                                                                      |
+| **Mobile Phase**         | Liquid solvents or mixtures (e.g., chloroform–methanol, toluene–acetone, hexane–ethyl acetate).                                                   | Liquid solvents or organic–aqueous mixtures (e.g., butanol–acetic acid–water for amino acids).                                                                                                    |
+| **Development Modes**    | Ascending, descending, and two-dimensional (2D).                                                                                                  | Ascending, descending, **radial (circular)**, and two-dimensional (2D).                                                                                                                           |
+| **Visualization**        | UV light (254 nm / 365 nm), iodine vapour, ninhydrin, anisaldehyde, vanillin–sulfuric acid, and KMnO4                                             | Direct observation (colored compounds), UV light, ninhydrin, iodine vapour, anisaldehyde, and sulfuric acid charring.                                                                             |
+| **Key Applications**     | Drug purity testing, product degradation detection, drug detection in blood/urine, PKU, and separating lipids, steroids, alkaloids, and pigments. | Amino acid analysis (e.g., PKU, maple syrup urine disease), carbohydrate analysis, pigment separation, purity checks, and qualitative drug/metabolite screening (now often replaced by TLC/HPLC). |
+
 
 
 ### HPLC

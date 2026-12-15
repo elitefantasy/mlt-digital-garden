@@ -1,7 +1,21 @@
 ---
-{"dg-publish":true,"permalink":"/docs/hemostasis-and-coagulation-pathway-tests/","tags":["flashcards"],"created":"2026-10-14T08:54:12.432+05:30","updated":"2026-11-14T08:27:33.271+05:30","dg-note-properties":{"Subject":["haematology"],"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/hemostasis-and-coagulation-pathway-tests/","tags":["flashcards"],"created":"2026-11-17T19:15:35.650+05:30","updated":"2026-12-15T21:22:00.000+05:30","dg-note-properties":{"Subject":["haematology"],"tags":["flashcards"]}}
 ---
 
+
+### TOC
+- [[docs/Hemostasis & Coagulation Pathway Tests#1 Coagulation Factor\|1 Coagulation Factor]]
+- [[docs/Hemostasis & Coagulation Pathway Tests#2 Coagulation Pathway\|2 Coagulation Pathway]]
+- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|3 Coagulation profile]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|1.1 Main tests]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|Platelate aggregation studies]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|Prothrombin Time]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|2. Activated Partial Thromboplastin Time (APTT / PTT)]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|3. Thrombin Time (TT)]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|4. Manual Platelet Count & Peripheral Smear Estimation]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|5. D-Dimer Test]]
+	- [[docs/Hemostasis & Coagulation Pathway Tests#3 Coagulation profile\|6. Urea Clot Solubility Test (Factor XIII Screening)]]
+- [[docs/Hemostasis & Coagulation Pathway Tests#Tourniquet Test (Capillary Fragility Test)\|Tourniquet Test (Capillary Fragility Test)]]
 
 
 
@@ -77,7 +91,7 @@ Some substances involved in hemostasis are not numbered coagulation factors but 
 # 2 Coagulation Pathway
 ![Pasted image 20260820115030.png\|546](/img/user/Attachments/Pasted%20image%2020260820115030.png)
 
-# 3 Coagulation profile
+# 3 Coagulation profile 
 - diagnosis: bleeding or thrombosis, monitor anticoagulant therapy, and assess liver function or disseminated intravascular coagulation (DIC)
 
 ## 1.1 Main tests
@@ -127,7 +141,7 @@ d. factor 5 and 10
 normal prothrombin time (PT) is typically 12 seconds plus or minus 2 seconds. This corresponds to a normal baseline International Normalized Ratio (INR) of approximately 1.0 in healthy individuals
 <!--SR:!2026-11-18,4,270-->
 
-### Platelate aggregation studies
+## Platelate aggregation studies
 Platelet function and the response of platelets to specific agonists are directly assessed by <span style="color:rgb(255, 0, 0)">platelet aggregation studies</span>, especially light-transmission aggregometry (LTA)
 **Principle**
 - In LTA, platelet-rich plasma is exposed to agonists such as: ADP, Collagen, Epinephrine, Arachidonic acid, Ristocetin, Thrombin
@@ -140,44 +154,92 @@ Platelet function and the response of platelets to specific agonists are directl
 - Effects of antiplatelet drugs such as aspirin and clopidogrel.
 LTA is widely regarded as the reference or **“gold-standard”** laboratory method for investigating **platelet function disorders**, although results can be affected by platelet count, sample handling, medications, and preanalytical factors
 
-## 1.2 Specimen and collection
+## Prothrombin Time
+- **Principle:** Measures clotting time of citrated plasma after adding **tissue thromboplastin** and **calcium chloride**; evaluates the **extrinsic + common pathways**
+- **Specimen & Materials:** Venous blood in **sodium citrate** (**9:1** blood:anticoagulant ratio) ; platelet-poor plasma (centrifuged at **4500 rpm for 15 min**), thromboplastin reagent, **0.025 M** $\text{CaCl}_2$, normal control plasma, **37°C** water bath, stopwatch/coagulometer
+- **Procedure:**
+    1. Pre-warm reagents and glassware at **37°C for 15 min**6.
+    2. Add **0.1 mL test plasma + 0.1 mL thromboplastin** and incubate in water bath6.
+    3. After **1 min**, add **0.1 mL** $\text{CaCl}_2$, start stopwatch immediately, and gently tilt tube until clot forms67.
+    4. Repeat with control plasma and record clotting times7.
+- **Normal Range & Reporting:** **11–16 seconds**. Reported as Patient PT vs Control PT (seconds), **PT ratio** (Patient/Control), or **INR** (International Normalized Ratio, WHO-standardized using the reagent’s **ISI**)
+- **Clinical Uses:** Screens **Factors I, II, V, VII, X**; monitors oral anticoagulant therapy (**warfarin**); assesses liver function; pre-procedure testing (e.g., liver biopsy)910.
+- **Causes of Prolonged PT:** Liver disease, Vitamin K antagonist therapy (warfarin, coumarins), Vitamin K deficiency (obstructive jaundice, newborn hemorrhagic disease), factor I/II/V/VII/X deficiency, and **DIC**
+- **Key Precautions:** Maintain **9:1** blood:citrate ratio, avoid hemolyzed/clotted samples, test within **2 hours**, adjust for abnormal hematocrit, keep at **37°C**, and always run a control
 
-- **Specimen:** Platelet-poor citrated plasma.
-- **Tube:** Light-blue-top tube containing **3.2% sodium citrate**.
-- **Blood-to-anticoagulant ratio:** :: 9:1.
-<!--SR:!2026-11-26,12,250-->
-- Fill the tube to the marked level; underfilling can falsely prolong clotting times.
-- Mix gently by inversion; do not shake.
-- Avoid clotted or hemolyzed samples.
-- For patients with hematocrit above 55%, the citrate volume should be adjusted.
 
-## 1.3 Principle
 
-### Prothrombin time
-Plasma is recalcified and mixed with tissue thromboplastin containing tissue factor and phospholipid. The time required to form a fibrin clot is measured.
+## 2. Activated Partial Thromboplastin Time (APTT / PTT)
 
-$\text{PT evaluates extrinsic pathway} + \text{common pathway}$
+- **Principle:** Measures clotting time of citrated plasma using a **surface activator (e.g., kaolin)**, **phospholipid substitute**, and **calcium chloride**; evaluates the **intrinsic + common pathways**
+- **Method:**
+    1. Mix **0.1 mL plasma + 0.1 mL kaolin**; incubate at **37°C for 10 min**
+    2. Pre-warm phospholipid + $\text{CaCl}_2$ mixture at **37°C**
+    3. Add **0.2 mL** of the mixture to the plasma–kaolin tube, start stopwatch immediately, and record clotting time (repeat with control)
+- **Reference Interval & Reporting:** **30–40 seconds**; considered abnormal if **≥ 8 seconds longer than control**
+- **Clinical Uses:** Most reliable screening test for coagulation disorders; detects deficiencies of **Factors II, V, VIII, IX, X, XI, XII**; diagnoses **Hemophilia A & B**; detects circulating inhibitors; **monitors heparin therapy**
+- **Causes of Prolonged APTT:** Hemophilia A & B, **von Willebrand disease**, DIC, advanced liver disease, **heparin therapy**, Vitamin K deficiency, and oral anticoagulants
 
-It mainly detects abnormalities involving factor VII and factors X, V, II, and fibrinogen.
+## 3. Thrombin Time (TT)
+- **Principle:** Measures clotting time of citrated plasma after adding **commercial thrombin + calcium**; directly evaluates **fibrinogen → fibrin** conversion
+- **Method:** Warm **0.2 mL test plasma** and **0.2 mL control plasma** separately at **37°C for 1 min** → add **0.1 mL thrombin reagent** → start stopwatch immediately and record clotting time
+- **Reference Range:** **15–19 seconds** (patient result should be within **±2 seconds of control**)[22].
+- **Causes of Prolonged TT:** **Hypofibrinogenemia** (↓ fibrinogen), **afibrinogenemia** (absent), **dysfibrinogenemia** (dysfunctional fibrinogen), intravascular coagulation, and therapy interference
 
-### Activated partial thromboplastin time
-Plasma is mixed with a partial thromboplastin reagent, an activator, and calcium. The clotting time is measured.
+## 4. Manual Platelet Count & Peripheral Smear Estimation
 
-aPTT evaluates intrinsic pathway + common pathway
+- **Principle & Equipment:** Diluted blood with **RBC lysis** leaves platelets visible for counting using an **Improved Neubauer counting chamber** and **RBC pipette**
+- **Diluting Fluids:**
+    - **Brecher–Cronkite Fluid:** **1% ammonium oxalate** (lyses RBCs, preserves platelets; stored at **4°C** after filtration)
+    - **Dacie’s Fluid:** Sodium citrate dihydrate (anticoagulant), formalin (preservative), **brilliant cresyl blue** (stains platelets), distilled water (stock diluted 1:10 before use)
+    - **Rees–Ecker Fluid**
+- **Manual Procedure:** Mix EDTA blood → aspirate to **0.5 mark** in RBC pipette → fill with **1% ammonium oxalate to 101 mark** → mix by rotation → discard **first 2–3 drops** → charge Neubauer chamber by capillary action → let settle **5 minutes**
+- **Microscopy & Formula:** Reduce light (iris diaphragm), lower condenser, and use fine focus; count **small, bright, refractile** platelets in the **central 1 mm × 1 mm square** 
+- $\text{Platelet Count (/mm}^3\text{)}$ = $\text{Number in central square} \times 200$
+- **Smear Estimation & Reticulated Platelets:**
+    - **Rough Estimation (oil immersion):** Normal ratio is **1 platelet per 500–1000 RBCs**; **1 platelet/oil immersion field ≈ 15,000–20,000 /mm³**. Always cross-check for **platelet clumping** (invalidates count)
+    - **Reticulated Platelets:** Immature marrow platelets containing **residual RNA**; reflect platelet production activity
 
-It assesses factors XII, XI, IX, VIII, X, V, II, and fibrinogen.
+## 5. D-Dimer Test
 
-## 1.4 Pattern interpretation
+- **Principle:** Detects **D-dimer**, a fibrin degradation product with **cross-linked D domains** released when **plasmin** degrades **Factor XIIIa–cross-linked fibrin** Indicates both **coagulation and fibrinolysis** have occurred. Measured via **anti-D-dimer immunoassays** (ELISA, immunoturbidimetric, latex-enhanced; quantitative preferred)
+- **Specimen:** Venous blood in **3.2% sodium citrate (9:1 ratio)**, platelet-poor plasma; adjust citrate for high hematocrit
+- **Units & Clinical Cutoffs:**
+    - FEU values are approximately twice DDU values
+    - Reported as **FEU** (Fibrinogen Equivalent Units) or **DDU** (D-dimer Units) — **not interchangeable** (**500 µg/L FEU ≈ 250 µg/L DDU**)
+    - **Standard cutoff:** **500 µg/L FEU** (low/intermediate-risk VTE)
+    - **Age-adjusted (>50 years):** **Age × 10 µg/L FEU** (e.g., 75 years → 750 µg/L FEU)
+    - **YEARS Algorithm:** 0 criteria → **1000 µg/L FEU**; ≥1 criterion → **500 µg/L FEU**
+    - **Pregnancy:** Physiologically elevated; standard cutoffs unreliable alone (use pregnancy-adapted pathways)
+- **Interpretation & Uses:** **Negative test** strongly rules out **VTE (DVT/PE)** in low/intermediate-risk patients **Positive test** indicates increased fibrin turnover (non-specific; requires imaging to confirm thrombosis) Also used in **DIC**, suspected aortic dissection, and as a prognostic marker in sepsis, malignancy, and COVID-19
+- **Causes of Raised D-Dimer:** DVT, PE, DIC, infection/sepsis, pregnancy, aging, surgery/trauma, malignancy, renal disease, inflammatory disorders
 
-|PT/INR|aPTT|Possible causes|
-|---|---|---|
-|Prolonged|Normal|Factor VII deficiency, early vitamin K deficiency, warfarin effect, liver disease|
-|Normal|Prolonged|Hemophilia A or B, heparin therapy, factor XI deficiency, lupus anticoagulant|
-|Prolonged|Prolonged|Common-pathway factor deficiency, severe liver disease, DIC, massive transfusion|
-|Normal|Normal|Platelet disorder, von Willebrand disease, mild factor deficiency, vascular cause|
-|Prolonged|Prolonged + low fibrinogen + high D-dimer|Suggestive of consumptive coagulopathy such as DIC|
+### A. Latex Agglutination Method
 
-D-dimer is not specific for thrombosis; it can also increase with infection, inflammation, pregnancy, malignancy, surgery, trauma, and aging.
+- **Principle:** Latex particles coated with monoclonal anti-D-dimer antibodies react with D-dimer in patient plasma; if present in sufficient concentration, **visible agglutination** occurs
+- **Requirements:** Patient plasma, D-dimer latex reagent, reaction slide, mixing sticks, positive and negative controls, and pipettes
+- **Procedure:** Bring reagents/samples to recommended temperature → place 1 drop of patient plasma on reaction slide → add 1 drop of D-dimer latex reagent → mix with a separate mixing stick → rotate slide per manufacturer instructions → observe for visible agglutination
+- **Interpretation:** **Positive** = visible agglutination (above detection threshold); **Negative** = no visible agglutination (below threshold)
+
+### B. ELISA Method (Sandwich ELISA)
+- **Principle:** D-dimer in plasma binds to specific anti-D-dimer antibodies, and an enzyme-linked detection system produces a color reaction measured by an ELISA reader
+- **Sandwich ELISA Sequence:** Coat plate with capture antibody → block with **BSA or milk** (prevents non-specific binding) → add sample with target antigen → add labeled detection antibody (binds a different epitope) → add enzyme conjugate (**HRP or AP**) → add substrate and read signal
+- **Procedure:** Add plasma to antibody-coated microtiter wells → incubate → wash to remove unbound substances → add enzyme-labeled detection antibody → incubate and wash again → add chromogenic substrate → allow color development → add stop solution (if specified) → measure absorbance on ELISA reader → calculate concentration using a **calibration curve**
+- **Interpretation:** Greater color intensity indicates higher D-dimer concentration within the assay's measuring range
+
+### C. Immunoturbidimetric Method
+- **Principle:** D-dimer reacts with antibody-coated latex microspheres, forming antigen–antibody complexes/aggregates that **increase turbidity**; the analyzer measures the change in **light transmission or absorbance**, which correlates with D-dimer concentration
+- **Advantages:** Rapid testing, quantitative results, suitable for automated analyzers, and widely used in clinical laboratories
+
+## 6. Urea Clot Solubility Test (Factor XIII Screening)
+
+- **Background & Principle:** **Factor XIII** (activated by thrombin + $\text{Ca}^{2+}$ to **FXIIIa**) forms **covalent cross-links** to stabilize fibrin clots. **5 M urea** disrupts **non-covalent bonds only**—a normal cross-linked clot stays intact, whereas a clot lacking FXIII **dissolves**
+- **Method & Reagents:** Form clot from fresh blood or citrated plasma (using $\text{CaCl}_2$/thrombin for plasma) → transfer clot to **5 M urea** (or more sensitive **1% monochloroacetic acid**) → incubate at **37°C** and observe up to **24 hours** alongside a control
+- **Interpretation:**
+    - **Negative (Normal):** Clot remains intact → severe FXIII deficiency unlikely
+    - **Positive (Abnormal):** Clot dissolves → **severe FXIII deficiency** suspected
+- **Key Exam Pearl:** **PT, APTT, and TT are all normal** in FXIII deficiency because FXIII acts _after_ fibrin formation. Suspect FXIII deficiency when screening tests are normal alongside **delayed bleeding, umbilical stump bleeding, poor wound healing, recurrent pregnancy loss, or intracranial hemorrhage**
+- **Limitations & Confirmatory Test:** Qualitative test that detects **severe deficiency only** (replaced by the **FXIII activity assay**, the gold standard). False positives occur with low fibrinogen, poor clot formation, or mechanical disruption; false negatives occur with high fibrinogen or short incubation
 
 
 # Tourniquet Test (Capillary Fragility Test)
@@ -237,4 +299,6 @@ The Tourniquet Test is highly specific for detecting capillary fragility and pla
 - **Vitamin K Deficiency & Liver Cirrosiss:** These conditions alter coagulation factors (such as Factors II, VII, and X) and prolong the Prothrombin Time (PT), causing delayed clotting when a patient gets a cut. However, because platelet counts remain normal, capillaries are still properly repaired and do _not_ become fragile, meaning the Tourniquet Test remains **negative**.
 - **Hemophilia A:** This is a genetic deficiency of **Factor VIII**. While it causes delayed clot formation, mucosal bleeding, and gum bleeding, the capillaries themselves are not fragile. Thus, the Tourniquet Test is **negative**.
 - **Diagnostic Value:** Consequently, an abnormal/positive Tourniquet Test specifically indicates **capillary fragility due to thrombocytopenia** (such as in Dengue) and is not triggered by classic coagulation factor pathway defects.
+
+
 

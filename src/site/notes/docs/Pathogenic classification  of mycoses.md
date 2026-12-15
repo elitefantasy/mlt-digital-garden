@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-12-10T09:15:48.043+05:30","updated":"2026-12-09T20:58:46.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
+{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-11-24T18:14:38.960+05:30","updated":"2026-12-09T20:58:46.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
 ---
 
 

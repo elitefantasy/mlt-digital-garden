@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/nucleic-acids/","created":"2026-12-10T09:15:47.543+05:30","updated":"2026-12-09T19:49:08.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/docs/nucleic-acids/","created":"2026-12-09T19:41:41.410+05:30","updated":"2026-12-09T19:49:08.000+05:30","dg-note-properties":{}}
 ---
 
 
