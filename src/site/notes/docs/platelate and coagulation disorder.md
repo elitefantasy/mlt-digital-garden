@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/platelate-and-coagulation-disorder/","created":"2026-12-15T19:46:53.670+05:30","updated":"2026-12-15T21:11:24.000+05:30","dg-note-properties":{"Sem4Sub":["Immunology"]}}
+{"dg-publish":true,"permalink":"/docs/platelate-and-coagulation-disorder/","created":"2026-12-21T19:22:55.500+05:30","updated":"2026-12-21T06:23:04.000+05:30","dg-note-properties":{"Sem4Sub":["Immunology"]}}
 ---
 
 Links
@@ -34,13 +34,13 @@ Platelet disorders cause **superficial, mucocutaneous bleeding** (skin, gums, no
 ## 3. Quantitative Disorders
 
 ### A. Thrombocytopenia (Platelet count <150,000 /µL)
-- **Causes & Pathophysiology:**
-    1. **Decreased Production (Bone marrow failure):** Aplastic anemia, leukemia infiltration, chemotherapy-induced suppression.
-    2. **Increased Destruction:**
-        - _Immune-mediated:_ **ITP**.
-        - _Non-immune:_ **DIC**, drug-induced.
-    3. **Abnormal Sequestration:** **Splenomegaly** (normally ~1/3 of platelets are stored in the spleen; excessive trapping lowers circulating platelets).
-    4. **Other:** Increased consumption, dilution.
+Critical value of platelate is less than 20000
+
+Why happens 
+- bone marrow failure 
+- due to increased destruction of platelate : 
+	- immune mediated : ITP
+	- non immune : DIC , drug-induced
 - **Lab Evaluation:**
     - **CBC:** ↓ Platelet count; ↓ Hb if bleeding is present.
     - **Peripheral Smear:** Reduced platelets; **large platelets** in ITP; abnormal cells if leukemia is present.

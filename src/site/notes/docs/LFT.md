@@ -1,28 +1,65 @@
 ---
-{"dg-publish":true,"permalink":"/docs/lft/","tags":["flashcards"],"created":"2026-09-23T18:25:49.100+05:30","updated":"2026-10-06T21:02:48.000+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Biochemistry"]}}
+{"dg-publish":true,"permalink":"/docs/lft/","tags":["flashcards"],"created":"2026-09-23T18:25:49.100+05:30","updated":"2026-12-19T10:31:22.000+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Biochemistry"]}}
 ---
 
 
+before we even begin LFT we must know a little about liver
 
-# 1. Physiological Functions of the Liver
+## anatomy of liver
+![Pasted image 20261219092520.png](/img/user/Attachments/Pasted%20image%2020261219092520.png)
+- weighs about 1.2 to 1.5 kg
+- located in right upper quadrant , beneath diaphragm
+- liver is divided into 4 lobes
+- right lobe is largest
+- key ligaments : **Falciform ligament:** Separates the right and left lobes 
+- The liver is unique because it receives a **dual blood supply**: 
+	- **Hepatic Portal** : Vein Carries nutrient-rich, deoxygenated venous blood from the GI tract, spleen, and pancreas.
+	- **Proper Hepatic Artery** : Branch of the celiac trunk; supplies oxygen-rich arterial blood.
+	- **Venous Drainage:** Blood mixes in hepatic sinusoids, drains into central veins, then exits via **hepatic veins** directly into the **inferior vena cava (IVC)**.
 
-* **Metabolic Function:** carbohydrate metabolism (glycogen storage and gluconeogenesis), lipid metabolism (cholesterol and lipoprotein synthesis), and protein metabolism.  
-* **Synthetic Function:** Synthesizes essential plasma proteins such as albumin and critical blood clotting factors (Fibrinogen, Prothrombin).  
-* **Detoxification and Excretion:** Neutralizes toxins, drugs, and hormones; converts toxic ammonia into urea for renal excretion and processes bilirubin.  
-* **Storage Function:** Acts as a reservoir for essential substances including glycogen, vitamins (A, D, B12), and minerals (Iron, Copper).  
-* **Biliary Function:** Produces bile, which is essential for the emulsification and absorption of dietary fats and fat-soluble vitamins.
+**Hepatic Lobule**
+![Pasted image 20261219100304.png\|422](/img/user/Attachments/Pasted%20image%2020261219100304.png)
+- the liver is organized into hexagonal **hepatic lobules**
+- Central Vein
+- Portal Triads (at each corner).
+- Hepatic Sinusoids : it has kupfer cells
+## Function of lever
+- metabolism : glycogen store , gluconeogenesis . lipid metabolism , protein metabolism
+- synthesis : plasma proteins, clotting factors **Factors I, II, V, VII, IX, X, XI, and XII** 
+- detoxification and excretion : converts toxic ammonia into urea and it also process bilrubin
+- storage : glycogen , vitamins (A, D, B12) and minerals (iron , copper)
+- biliary function : produce bile. now question is function of bile is ? also learn about bilirubin [[docs/bilirubin\|bilirubin]]
 
----
+## Liver disorder
+- jaundice , hemolytic jaundice , hepatocellular jaundice, obstructive jaundice
+- failure of hepatic cell : hepatitis , cirhosis, tumours
+- liver abscess can be caused by acute appendicitis or amoebic dysentry
+- glycogen storage disease
 
-# 2. Bilirubin
-[[docs/bilirubin\|bilirubin]]
+
+# LFT Parameters
+1. Total Bilirubin: 0.3 – 1.2 mg/dL
+2. Direct (Conjugated) Bilirubin: 0.1 – 0.3 mg/dL
+3. Indirect (Unconjugated) Bilirubin: 0.2 – 0.8 mg/dL
+4. ALT (SGPT): 7 – 56 U/L
+5. AST (SGOT): 10 – 40 U/L
+6. Alkaline Phosphatase (ALP): 44 – 147 U/L
+7. Gamma-Glutamyl Transferase (GGT): 9 – 48 U/L
+8. Total Protein: 6.0 – 8.3 g/dL
+9. Albumin: 3.5 – 5.0 g/dL
+10. Globulin: 2.0 – 3.5 g/dL
+11. A/G Ratio (Albumin/Globulin): 1.1 – 2.5
+12. Lactate Dehydrogenase (LDH): 140 – 280 U/L
+
+
+
+
 
 
 
 ---
 
 # 3. Proteins and Coagulation
-
 The liver is the sole site of synthesis for major plasma proteins like albumin and clotting factors.
 
 ## 3.a Serum Proteins and A:G Ratio
@@ -62,8 +99,6 @@ $$
 The resulting pyruvate is then reduced to lactate by lactate dehydrogenase (LDH) while oxidizing NADH to NAD+.
 The rate of decrease in absorbance at 340 nm is directly proportional to ALT activity.
 
-Q: in 
-
 
 ### b. AST (Aspartate Aminotransferase): 
  L-aspartate and alpha-ketoglutarate are converted to oxaloacetate and L-glutamate by AST.   
@@ -98,23 +133,6 @@ Total ALP elevation is common but non-specific. Isoenzyme fractionation tells yo
 - **Immunoassays** specific for bone ALP or placental ALP when targeted questions are needed.
 
 
----
-
-# 5. LFT Parameters
-| **Category**                      | **Parameter**                         | **Typical Reference Range**                     | **Clinical Significance**                                                                                              |
-| --------------------------------- | ------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **Bilirubin Markers**             | **Total Bilirubin**                   | 0.2 – 1.2 mg/dL                                 | Measures total circulating bile pigment; evaluates jaundice and hemolysis.                                             |
-|                                   | **Direct (Conjugated) Bilirubin**     | 0.0 – 0.3 mg/dL                                 | High levels indicate biliary obstruction or intrahepatic cholestasis.                                                  |
-|                                   | **Indirect (Unconjugated) Bilirubin** | 0.2 – 0.8 mg/dL                                 | Calculated (Total − Direct); elevates in hemolysis or Gilbert syndrome.                                                |
-| **Hepatocellular Enzymes**        | **ALT (SGPT)**                        | 7 – 56 U/L                                      | Highly liver-specific; rises sharply during acute hepatocellular damage (e.g., viral hepatitis, toxins).               |
-|                                   | **AST (SGOT)**                        | 10 – 40 U/L                                     | Present in liver, cardiac, and skeletal muscle; elevated in liver injury, alcohol-induced disease, or muscle necrosis. |
-|                                   | **AST/ALT (De Ritis) Ratio**          | ~1.0 (< 1 in viral, > 2 in alcoholic hepatitis) | Differentiates etiology of liver disease.                                                                              |
-| **Biliary / Cholestatic Enzymes** | **ALP (Alkaline Phosphatase)**        | 30-120 U/L                                      | Marker of biliary duct obstruction, cholestasis, or high bone turnover.                                                |
-|                                   | **GGT (Gamma-Glutamyl Transferase)**  | 9 – 48 U/L                                      | Confirms whether elevated ALP is hepatic vs. bony origin; sensitive to alcohol consumption.                            |
-| **Synthetic Function / Proteins** | **Total Protein**                     | 6.0 – 8.3 g/dL                                  | Measures combined albumin and globulin content in serum.                                                               |
-|                                   | **Albumin**                           | 3.5 – 5.0 g/dL                                  | Synthesized exclusively by the liver; monitors chronic liver function and nutritional status.                          |
-|                                   | **Globulin**                          | 2.0 – 3.5 g/dL                                  | Calculated (Total Protein − Albumin); reflects immune system activity.                                                 |
-|                                   | **A/G Ratio**                         | 1.0 – 2.2                                       | Inversion (< 1.0) often indicates chronic liver disease, cirrhosis, or multiple myeloma.                               |
 # V. Clinical Summary for Examinations
 
 ## Differential Diagnosis via AST/ALT Ratio

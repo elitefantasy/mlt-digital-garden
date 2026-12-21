@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/histology-staining/","tags":["flashcards/sem4","sem4"],"created":"2026-11-24T18:14:40.840+05:30","updated":"2026-11-23T09:08:22.000+05:30","dg-note-properties":{"tags":["flashcards/sem4","sem4"],"Sem4Sub":["Histology"]}}
+{"dg-publish":true,"permalink":"/docs/histology-staining/","tags":["flashcards/sem4","sem4"],"created":"2026-12-16T21:10:03.290+05:30","updated":"2026-12-16T18:41:24.000+05:30","dg-note-properties":{"tags":["flashcards/sem4","sem4"],"Sem4Sub":["Histology"]}}
 ---
 
 - [[docs/Histology Staining#Hematoxylin Stain and Eosin Stain\|Hematoxylin Stain and Eosin Stain]]
@@ -85,8 +85,6 @@
 ### 3) Major alum hematoxylins: composition and features
 - most common used stain : Harris Hematoxylin
 #### 1) Ehrlich’s hematoxylin (1886)
-- **Type:** , regressive,  natural ripening
-- **Mordant:** **Potassium alum** (or ammonium alum) → provides **Al³⁺**.
 - **Typical composition (classic formula):** Hematoxylin, Potassium alum (or ammonium alum), Glycerol, Ethanol (alcohol), Distilled water, Sometimes **glacial acetic acid** to sharpen nuclear detail, No chemical oxidant originally (ripens naturally over weeks). 
 - **Features / uses:**
     - Deep, stable nuclear staining.
@@ -94,8 +92,6 @@
     - Long shelf life once ripened. 
 
 #### 2) Delafield’s hematoxylin
-- **Type:** Alum hematoxylin; **naturally ripened**, then stabilized.
-- **Mordant:** **Ammonium alum** or **potassium alum**.
 - **Typical composition:**
     - Hematoxylin dissolved in **alcohol**
     - Saturated solution of **ammonium alum** (or potassium alum) in water
@@ -377,3 +373,18 @@ an ideal mounting medium should
 - dry slow
 - may become yellow with age
 - more expensive than DPX
+
+# Coversliping technique
+- why we do it : preserve tissue, improve optical clarity, long term storage
+
+types of coverslip
+1. glass : commonly used
+2. plastic : used in automated coverslipping machine
+
+procedure
+1. clean slide
+2. apply mounting medium on tissue section
+3. hold coverslip at 45 degree
+4. lower the coverslip
+5. remove excess mount
+6. drying

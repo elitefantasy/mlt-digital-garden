@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/bilirubin/","tags":["flashcards"],"created":"2026-09-23T21:33:25.640+05:30","updated":"2026-09-25T10:23:40.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/bilirubin/","tags":["flashcards"],"created":"2026-09-23T21:33:25.640+05:30","updated":"2026-12-19T10:11:32.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
 ---
 
 
@@ -52,4 +52,4 @@ Two widely used diazo methods you’ll see in textbooks and lab manuals:
     - Uses **caffeine–sodium benzoate** as accelerator for total bilirubin.
     - Often measures a blue/green azobilirubin complex in alkaline medium around **600 nm** (or sometimes 546–560 nm depending on the kit)
 
-# [[docs/Urine#Bilirubin Urine Based Test\|Urine#Bilirubin Urine Based Test]]
+

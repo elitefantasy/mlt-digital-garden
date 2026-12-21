@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-10-17T09:23:03.180+05:30","updated":"2026-12-08T19:21:42.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology-examples/","tags":["flashcards/sem4"],"created":"2026-10-17T09:23:03.180+05:30","updated":"2026-12-16T09:29:16.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"]}}
 ---
 
 
@@ -92,11 +92,4 @@
 - **_Schistosoma japonicum_:** Round or oval eggs (70-80 um) with a very **small, inconspicuous lateral knob/spine**  Excreted primarily in **stool**
 <!--SR:!2026-10-19,2,150-->
 
-#### B. Hermaphroditic Flukes
-
-- _Fasciola hepatica_ (Sheep Liver Fluke) & _Fasciolopsis buski_ (Giant Intestinal Fluke): 
-	- Large, ovoid, bile-stained, yellowish-brown eggs (140 um) long, 80um wide) .They feature a smooth shell with a distinct cap-like lid called an **operculum** at one end. (Note: The eggs of these two flukes are morphologically identical and cannot be differentiated from each other
-- _Paragonimus westermani_ (Lung Fluke): 
-	- Oval, thick-shelled, golden-brown eggs (80 um by 55 um)  with a flat **operculum** at one end . Excreted primarily in **sputum**, but can be swallowed and detected in **stool**
-- _Clonorchis sinensis_ (Chinese Liver Fluke): Small, distinctive **flask-shaped** eggs (20-35 um) with a convex operculum at the top and a **small, pointed knob at the posterior end** opposite the operculum ``.
 

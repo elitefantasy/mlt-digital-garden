@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/hemostasis-and-coagulation-pathway-tests/","tags":["flashcards"],"created":"2026-11-17T19:15:35.650+05:30","updated":"2026-12-15T21:22:00.000+05:30","dg-note-properties":{"Subject":["haematology"],"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/hemostasis-and-coagulation-pathway-tests/","tags":["flashcards"],"created":"2026-12-16T21:10:00.960+05:30","updated":"2026-12-21T20:28:30.000+05:30","dg-note-properties":{"Subject":["haematology"],"tags":["flashcards"]}}
 ---
 
 
@@ -24,7 +24,7 @@
 Coagulation factors are plasma or tissue proteins that participate in **secondary hemostasis**, ultimately converting fibrinogen into a stable fibrin clot. Most are synthesized in the liver; important exceptions include **tissue factor**, which is produced by  :: extravascular cells, **factor VIII**, produced mainly by endothelial cells and hepatic sinusoidal endothelial cells, and **factor IV**, which is calcium rather than a protein.
 <!--SR:!2026-11-15,1,230-->
 
-<!--SR:!2026-09-28,5,210-->
+
 
 | Factor   | Common name                                      | Main function                                                                                                                             | Principal site of production                                                                               | Important notes                                                                                                            |
 | -------- | ------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -88,6 +88,32 @@ Some substances involved in hemostasis are not numbered coagulation factors but 
 | Vitamin K deficiency                     | Reduced II, VII, IX and X; PT usually becomes abnormal first because factor VII has a short half-life                               |
 | Severe liver disease                     | Reduced synthesis of most coagulation factors, with factor VIII relatively preserved or increased because of endothelial production |
 | DIC                                      | Consumption of platelets and coagulation factors, commonly with prolonged PT/aPTT and reduced fibrinogen                            |
+## Hemophilia
+- it is due to the deficiency of clotting factor hemophilia A (factor 8) , B (factor 9) and C (factor 11)
+- it is a x linked recessive disorder
+- and because male has only one X chromosome , male are mainly affected
+- why it happens
+	- due to genetic mutation
+	- hereditary
+![Pasted image 20261221201903.png](/img/user/Attachments/Pasted%20image%2020261221201903.png)
+
+- so these factors are ultimately responsible for activating factor 10 from there a common pathway starts and fibrin clot is formed
+- function of factor 8 is that it activates factor 9 which activates 10
+- its defficiency leads to
+	- bleeding may be worsened due to increased fibrinolysis
+	- clinical features : prolonged bleeding after injury, hemarthrosis, NO PETECHIAE (unlike platelate disorder)
+- Lab findings 
+	- BT is normal
+	- platelet count is normal
+	- PT is normal
+	- aPTT is prolonged
+	- confirmed by factor 8 assay
+- Treatment 
+	- respective factor concentration is given
+	- desmopressin for hemophilia A, it stimulate the release of vWF
+	- Emicizumab : monoclonal antibody for routine prophylaxis in hemophilia A
+
+---
 # 2 Coagulation Pathway
 ![Pasted image 20260820115030.png\|546](/img/user/Attachments/Pasted%20image%2020260820115030.png)
 
@@ -183,7 +209,7 @@ LTA is widely regarded as the reference or **“gold-standard”** laboratory me
 ## 3. Thrombin Time (TT)
 - **Principle:** Measures clotting time of citrated plasma after adding **commercial thrombin + calcium**; directly evaluates **fibrinogen → fibrin** conversion
 - **Method:** Warm **0.2 mL test plasma** and **0.2 mL control plasma** separately at **37°C for 1 min** → add **0.1 mL thrombin reagent** → start stopwatch immediately and record clotting time
-- **Reference Range:** **15–19 seconds** (patient result should be within **±2 seconds of control**)[22].
+- **Reference Range:** **15–19 seconds** (patient result should be within **±2 seconds of control**)
 - **Causes of Prolonged TT:** **Hypofibrinogenemia** (↓ fibrinogen), **afibrinogenemia** (absent), **dysfibrinogenemia** (dysfunctional fibrinogen), intravascular coagulation, and therapy interference
 
 ## 4. Manual Platelet Count & Peripheral Smear Estimation

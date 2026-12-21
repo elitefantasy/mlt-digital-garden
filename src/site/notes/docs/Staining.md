@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/staining/","tags":["flashcards"],"created":"2026-10-13T19:14:29.600+05:30","updated":"2026-10-15T20:10:32.000+05:30","dg-note-properties":{"Sem4Sub":"Histology","tags":["flashcards"],"share_link":"https://share.note.sx/6n6kil3y#+7WHv+/UHdwtb4Ygzr2G4Q","share_updated":"2026-09-07T09:05:10+05:30"}}
+{"dg-publish":true,"permalink":"/docs/staining/","tags":["flashcards"],"created":"2026-12-16T21:10:00.900+05:30","updated":"2026-12-16T18:53:30.000+05:30","dg-note-properties":{"Sem4Sub":"Histology","tags":["flashcards"],"share_link":"https://share.note.sx/6n6kil3y#+7WHv+/UHdwtb4Ygzr2G4Q","share_updated":"2026-09-07T09:05:10+05:30"}}
 ---
 
 
@@ -180,6 +180,7 @@ Discovered by Hans Christian Gram in 1884, divides bacteria into two categories:
 
 ## 3.2 Ziehl-Neelsen (ZN) / Acid-Fast Stain
 
+<div class="youtube-embed"><iframe src="https://www.youtube.com/embed/A4lZLYVXGaA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 Discovered by Paul Ehrlich and modified by Ziehl and Neelsen, this stain is critical for detecting *Mycobacterium tuberculosis* and other Acid-Fast Bacilli (AFB).
 
 -   **Principle:** Acid-fast bacteria have a unique physical property—their cell walls contain massive amounts of lipids, specifically **mycolic acid**. This makes them highly resistant to standard dyes.

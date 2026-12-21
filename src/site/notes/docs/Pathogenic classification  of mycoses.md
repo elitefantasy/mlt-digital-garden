@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-11-24T18:14:38.960+05:30","updated":"2026-12-09T20:58:46.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
+{"dg-publish":true,"permalink":"/docs/pathogenic-classification-of-mycoses/","tags":["flashcards/sem4"],"created":"2026-11-24T18:14:38.960+05:30","updated":"2026-12-16T12:04:00.000+05:30","dg-note-properties":{"tags":["flashcards/sem4"],"Subject":["Microbiology"]}}
 ---
 
 
@@ -1425,3 +1425,99 @@ Use these ten high-yield anchors for last-minute review before exams:
 8. **Best Antigen Test**: **Urine galactomannan antigen** in disseminated disease / immunocompromised patients.
 9. **Serology Rule**: **CF titer 1:32** (sensitive, cross-reacts with _Blastomyces_); **ID** shows **M & H bands** (more specific, less sensitive; **H band = active/severe**).
 10. **Skin Test**: Histoplasmin (**≥5 mm**) = **epidemiology only**, NOT for clinical diagnosis.
+
+
+## 5.6 Blastomyces dermatitidis
+[[docs/Pathogenic classification  of mycoses#TOC\|#TOC]]
+*Blastomyces dermatitidis* is a **thermally dimorphic, true systemic fungal pathogen** that causes **blastomycosis** (also called **Gilchrist disease** or **North American blastomycosis**), a chronic **granulomatous and suppurative** infection primarily affecting the lungs and capable of disseminating via the bloodstream or lymphatics.
+
+### 1. Identity, Epidemiology, and Transmission
+| Attribute | Exam-Ready Detail |
+| :--- | :--- |
+| **Pathogenic Class** | **True systemic pathogen** (affects both **healthy/immunocompetent** and immunocompromised hosts) |
+| **Disease & Synonyms** | **Blastomycosis** (**Gilchrist disease** / **North American blastomycosis**) |
+| **Natural Habitat** | Warm, moist **wooded terrain** rich in decaying wood, leaves, or organic debris |
+| **Endemic Regions** | **North America** (**Ohio and Mississippi River valleys**, **Canada**); also documented in **India, Africa, and Central/South America** |
+| **Mode of Transmission** | **Inhalation of airborne conidia** when soil containing mycelial microfoci is disturbed (some cases of human-to-human transmission noted) |
+| **Risk Groups & Ratio** | **Men > Women** (**4:1 to 15:1**); outdoor workers, campers, outdoorsmen, hunters |
+
+### 2. Thermal Dimorphism and Morphology
+*Blastomyces dermatitidis* switches between an environmental mould form and a tissue yeast form depending on temperature:
+
+| Feature | Mould Phase (**25–30°C** / Environmental) | Yeast Phase (**35–37°C** / Human Tissue) |
+| :--- | :--- | :--- |
+| **Growth Rate & Colonies** | **Slow growth**; initially **white to cream-coloured**, later **tan or brown**; surface **cottony or fluffy** (e.g., on SDA at 30°C) | **Cream-coloured, wrinkled, waxy, and soft** colonies |
+| **Microscopic Morphology** | **Septate hyphae** bearing **small, round-to-oval or slightly pyriform (tear-drop shaped) conidia** on short conidiophores (singly or in clusters) | **Large, thick-walled, double-contoured, multinucleated, spherical/oval yeast cells (8–15 µm)** |
+| **Budding Hallmark** | Asexual conidia | **Single broad-based budding** (bud attaches via a broad base and often **enlarges to the same size as the parent yeast** before detaching) |
+
+### 3. Pathogenesis and Host Immune Response
+###### Stepwise Entry & Thermal Conversion
+1. **Exposure & Entry:** Disturbance of contaminated soil releases airborne conidia $\rightarrow$ **inhalation** into the respiratory tract $\rightarrow$ conidia reach the **alveolar spaces of the lungs**.
+2. **Thermal Transformation (~37°C):** Body temperature triggers conversion from **mould $\rightarrow$ thick-walled yeast** (an essential virulence characteristic).
+3. **Lung Multiplication:** Yeasts multiply in lung tissue, interact with **alveolar macrophages** and other immune cells, and cause tissue injury and pulmonary lesions (infection may remain **localised** or **disseminate** via bloodstream/lymphatics).
+
+#### Virulence Factors & Immune Evasion
+* **BAD1 (*Blastomyces* Adhesin 1):** Key virulence factor that mediates **attachment to host cells**, interferes with normal immune responses, reduces effective inflammation, and supports survival/persistence in tissues.
+* **Cell Wall $\alpha$-(1,3)-Glucan:** Masks immunologically active **$\beta$-glucan**, contributing to immune evasion.
+
+#### Tissue Inflammatory Reactions
+Host cellular immunity (**alveolar macrophages, neutrophils, T lymphocytes**) produces **two major types of tissue reactions** simultaneously:
+1. **Suppurative inflammation:** Accumulation of **neutrophils**, formation of **microabscesses**, and tissue destruction.
+2. **Granulomatous inflammation:** Accumulation of **macrophages**, formation of **epithelioid cells**, **multinucleated giant cells**, and **granulomas**.
+
+### 4. Clinical Features (Three Major Forms)
+#### A. Pulmonary Blastomycosis (Most Common)
+* Primary site of infection due to spore inhalation (causes **pneumonitis**; predominantly pulmonary symptoms).
+* **Features:** Fever and chills, persistent cough, chest pain, **dyspnoea**, excessive sweating, weight loss, fatigue/weakness, and **sputum production (sometimes with blood / haemoptysis)**.
+* Chest X-ray may show **multiple nodular and patchy lesions** in both lungs.
+
+#### B. Cutaneous Blastomycosis
+* Common manifestation of disseminated disease (spreads from lungs to skin via bloodstream).
+* **Sites:** Face, neck, arms, and legs.
+* **Characteristic Appearance:** Papules/pustules $\rightarrow$ **verrucous (wart-like)** or **ulcerative skin lesions** with **raised, irregular borders**, central ulceration, and pus or crust formation.
+
+#### C. Disseminated Blastomycosis
+Spreads beyond the lungs via bloodstream or lymphatics to multiple organ systems:
+* **Bone Involvement (Osteomyelitis):** Bone pain and tenderness, swelling, restricted movement, chronic bone infection, contiguous tissue abscesses, and draining sinuses / destructive bone lesions.
+* **Genitourinary Involvement (Men):** **Prostatitis**, **epididymitis**, testicular swelling, pain during urination.
+* **Central Nervous System (CNS):** Headache, fever, altered mental status, **meningitis**, **brain abscess**, cranial or epidural abscess.
+* **Other Organs:** Lymph node enlargement; liver and spleen involvement in some cases.
+
+### 5. Laboratory Diagnosis
+Laboratory diagnosis confirms blastomycosis and differentiates it from **histoplasmosis** and **tuberculosis**. *(Note: A negative result does **not** exclude blastomycosis.)*
+
+#### A. Specimen Collection by Site
+| Site of Infection | Preferred Specimen |
+| :--- | :--- |
+| **Pulmonary** | Sputum, bronchoalveolar lavage (BAL) |
+| **Skin** | Pus, tissue biopsy, skin scrapings |
+| **Bone** | Bone biopsy, aspirated pus |
+| **CNS** | Cerebrospinal fluid (CSF) |
+| **Genitourinary** | Urine, prostatic secretions or tissue |
+
+#### B. Direct Microscopy & Histopathology
+* **KOH Wet Mount (10–20% KOH):** Dissolves keratin and debris (examine at 40×); shows **large (8–15 µm), round/oval, thick double-contoured yeast cells with broad-based budding**.
+* **Gram Stain:** Yeast cells may appear **Gram-positive** (large round/oval structures with broad-based budding).
+* **Giemsa Stain:** Demonstrates yeast cells and fungal morphology in clinical specimens.
+* **Histopathology (PAS, GMS, H&E):** Useful for cutaneous, pulmonary, and disseminated disease; shows large thick-walled yeasts with **broad-based budding**, **granulomatous + suppurative inflammation**, neutrophilic infiltration, and giant cells.
+  * **PAS Stain:** Fungal cell walls appear **magenta or pink**.
+  * **GMS Stain:** Fungal cell walls appear **dark brown to black** (high contrast).
+
+#### C. Fungal Culture & Confirmation
+* **25–30°C (Mould):** Slow growth; white/cream $\rightarrow$ tan/brown cottony/fluffy colonies on SDA; **septate hyphae** with **small pyriform (tear-drop) / round-to-oval conidia** on short conidiophores.
+* **35–37°C (Yeast):** Cream-coloured, wrinkled colonies; thick-walled broad-based budding yeasts.
+* **Confirmatory Tests on Culture:** **Chemiluminescent DNA probe** (confirms *B. dermatitidis*); mould-to-yeast conversion (very time-consuming); repetitive-sequence-based PCR and nucleic acid sequencing.
+
+#### D. Antigen, Serology, and Molecular Tests
+* **Antigen Detection (Urine, Serum, BAL):** Detects galactomannan-related components; non-invasive urine test is useful in **disseminated infection**.
+  * **Limitation:** Shows **cross-reactivity with *Histoplasma capsulatum*** — interpret with microscopy, culture, and clinical findings.
+* **Serological Tests (Antibodies):**
+  * **Enzyme Immunoassay (EIA):** More sensitive than immunodiffusion, but less specific.
+  * **Immunodiffusion (using purified *B. dermatitidis* A antigen):** Better than complement fixation; sensitivity **~65–80%**.
+  * **Complement Fixation (yeast-phase antigen):** Historical/limited use (sensitivity and specificity too low).
+  * *Limitations:* Antibody production takes time, sensitivity varies, cross-reactivity occurs, and negative results do not exclude infection.
+* **Molecular (PCR / NAAT):** High analytical sensitivity in specialized labs, **not in routine use** for direct detection in clinical specimens.
+
+### 6. Treatment
+* **Treatment of Choice:** **Amphotericin** (**intravenous amphotericin** preparation initially), followed by **oral itraconazole**.
+

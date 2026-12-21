@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/helminths/","tags":["flashcards"],"created":"2026-12-08T19:18:01.620+05:30","updated":"2026-12-08T19:57:52.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
+{"dg-publish":true,"permalink":"/docs/helminths/","tags":["flashcards"],"created":"2026-12-08T19:18:01.620+05:30","updated":"2026-12-21T21:00:32.000+05:30","dg-note-properties":{"tags":["flashcards"]}}
 ---
 
 
@@ -30,9 +30,9 @@ Multicellular parasites.
 		1. schistosoma haematobium 
 		2. shistosoma mansoni 
 		3. schistosoma japonicum
-	2. [[docs/Parasitology Examples#B. Hermaphroditic Flukes \| Hermaphroditic Flukes]]
+	2. Hermaphroditic Flukes
 		1. lung fluke : paragonimus westermani
-		2. liver fluke : fasciola hepatica
+		2. liver fluke : [[docs/helminths#Fasciola Hepatica\|#Fasciola Hepatica]]  
 		3. intestinal fluke : fasciolopsis buski
 3. **cestode (tapeworm)**
 	1. Pseudophyllidea
@@ -584,8 +584,198 @@ The clinical presentation depends on where the cysticerci lodge, as summarized b
 
 
 ## Echinococcus granulosa
+
 [[docs/helminths#Classification\|helminths#Classification]]
-- if human gets infected with this , a cyst is formed in liver called hydatid cyst
-- diagnosis: casoni intradermal test
-- **Quest** the **casoni test antigen** is derived from  :: is a skin test: this echinococcus granulas antigen is collected from human or animal and is sterlized   using seitz or membrane filtration, left with small amount of antigen. now this fluid(0.2ml) intradermally is injected to a suspected person with infection and we also inject normal saline in other hand. if person is infected then rexn will be positive, rexn 5cm swollen see in half hour.
+
+##### 1. Classification, Hosts & Habitat
+* **Class:** Cestoda (Order: **Cyclophyllidea**) — also called the **dog tapeworm**.
+* **Parasite / Host Role:** Humans act as an **accidental (dead-end) intermediate host** (parasite cannot complete its life cycle in humans).
+* **Definitive Hosts:** **Dogs** (and other canines: wolves, foxes, jackals).
+  * **Adult Habitat:** Upper small intestine (**duodenum and jejunum**) of dogs.
+* **Intermediate Hosts:** **Sheep** (main), goats, cattle, horses, and **humans** (accidental).
+  * **Larval Habitat:** Internal organs (**liver** most common, **lungs** second most common) forming **hydatid cysts**.
+
+##### 2. Morphology
+| Stage | Key Exam Features |
+| :--- | :--- |
+| **Adult Worm** | • Very small cestode (**3–6 mm**)<br>• **Scolex:** **4 suckers** + rostellum with **2 rows of hooklets**<br>• **Neck:** Short<br>• **Strobila (3 segments only):** **1 immature, 1 mature, 1 gravid** proglottid (gravid segment contains eggs) |
+| **Egg** | • Morphologically **similar to *Taenia* eggs**<br>• **Oval, brown**, contains **6 hooklets** (hexacanth embryo) |
+| **Larval Stage (Hydatid Cyst)** | • Fluid-filled cyst containing **scolices (protoscolices)** inside<br>• Evaginates in dog intestine $\rightarrow$ develops into adult worm |
+
+##### 3. Life Cycle
+* Requires **2 hosts** (definitive + intermediate); **infective stage for humans = eggs** (via contaminated food/water or dog contact).
+1. **Adult worms** live in the small intestine of **dogs** $\rightarrow$ **eggs passed in dog feces**.
+2. **Grazing animals** (sheep, cattle) ingest eggs from contaminated pasture; **humans** ingest eggs via contaminated food/water or close dog contact.
+3. **Eggs hatch** in the intestine $\rightarrow$ embryos penetrate and enter the **portal bloodstream**.
+4. **Liver = first filter** $\rightarrow$ **hydatid cysts** form (most common site).
+5. **Lungs = second filter** $\rightarrow$ cyst formation (second most common site); may also spread to **brain, kidney, bones**, spleen, orbit, or pelvis.
+6. **Cycle completion:** Dogs get infected by eating cyst-containing organs of livestock $\rightarrow$ larvae evaginate and mature into adult worms in dog intestine.
+7. **Humans = dead-end host** (cycle is not completed).
+
+**Memory aid:** **Dog intestine (adult) $\rightarrow$ eggs in feces $\rightarrow$ ingested by sheep/human $\rightarrow$ portal circulation $\rightarrow$ Liver (1st filter) $\rightarrow$ Lungs (2nd filter) $\rightarrow$ hydatid cyst.**
+
+##### 4. Pathogenesis & Clinical Features
+###### Hydatid Cyst Structure & Fluid
+* **Growth:** Fluid-filled cyst, slow-growing ($\approx$ **0.5–1 cm in 6 months**), surrounded by a host fibrous capsule.
+* **3 Cyst Wall Layers:**
+	1. **Pericyst:** Outer, fibrous layer (**host origin**).
+	2. **Ectocyst:** Middle, **laminated, non-cellular** layer.
+	3. **Endocyst (Germinal layer):** Inner, **living and active** layer (produces **brood capsules**, scolices, and **daughter cysts**).
+* **Hydatid Fluid:** Clear/yellow, protein-rich, **highly antigenic** ($\rightarrow$ risk of **anaphylaxis**); contains **"hydatid sand"** (free larvae/protoscolices & hooklets).
+
+###### Clinical Features
+* Often **asymptomatic initially**; symptoms arise from **pressure** of the growing cyst.
+* **Liver (most common):** **Hepatomegaly**, abdominal pain, **jaundice** (bile duct obstruction).
+* **Lungs (2nd most common):** Cough, **hemoptysis**, chest pain, breathlessness, **lung collapse** (severe cases).
+* **Other Organs:**
+  * **Kidney:** Flank pain, hematuria.
+  * **Brain:** Seizures.
+  * **Bones:** Bone destruction $\rightarrow$ pathological fractures.
+  * Also **spleen, orbit, pelvis**.
+* **Allergic Reactions:**
+  * **Leakage** $\rightarrow$ **urticaria**.
+  * **Rupture** $\rightarrow$ **severe anaphylaxis** (life-threatening).
+
+##### 5. Laboratory Diagnosis & Imaging
+* **Imaging Techniques:**
+  * **Ultrasonography (USG):** **First choice**; shows double-layer cyst and **"water-lily" sign**.
+  * **CT Scan:** Detects site and extent (especially extrahepatic).
+  * **MRI:** Best for complex sites (spine, heart).
+  * **X-ray:** Lungs and bone lesions.
+  * **Intravenous Pyelography (IVP):** Kidney cysts.
+* **Cyst Content Examination (Microscopy):**
+  * Reveals **scolices (larval heads), brood capsules, and hooklets**.
+  * Done **after surgery** (**avoid diagnostic aspiration** $\rightarrow$ risk of **anaphylaxis**).
+* **Serological & Other Tests:**
+  * **Antibody Detection:** **ELISA**, immunofluorescence (IF), indirect hemagglutination (IHA) — more sensitive in **liver** than lung cases; latex agglutination, complement fixation (false positives possible).
+  * **Antigen Detection:** Circulating antigens in blood/CSF (diffusion, counter-immunoelectrophoresis).
+  * **Blood Findings:** **Eosinophilia** common.
+  * **Body Fluids:** Scolices in **sputum** (lung) or **urine** (kidney).
+  * **Molecular:** **PCR / DNA-based tests** (limited use — complex & less available).
+* **Casoni's Skin Test (Hypersensitivity test):** *Note: Now considered **obsolete** due to low specificity.*
+	* **Quest** the **casoni test antigen** is derived from :: is a skin test: this *Echinococcus granulosus* antigen is collected from human or animal and is sterilized using **Seitz or membrane filtration**, left with small amount of antigen. Now this fluid (**0.2 mL**) is injected **intradermally** to a suspected person with infection and we also inject **normal saline** in the other hand as control. If person is infected then reaction will be positive: **wheal and flare / 5 cm swelling** seen in **half hour (30 min)**.
 <!--SR:!2026-10-21,5,230-->
+
+##### 6. Treatment & Prevention (Prophylaxis)
+###### Treatment (Depends on cyst stage; USG guides therapy)
+* **PAIR Technique** (**P**uncture–**A**spiration–**I**njection–**R**easpiration):
+	* Minimally invasive, used in **selected early-stage cysts**.
+	* **Steps:** USG/CT-guided needle insertion $\rightarrow$ aspiration of fluid $\rightarrow$ injection of **scolicidal agent (ethanol/saline)** $\rightarrow$ re-aspiration.
+	* **Indications:** Cysts with internal echoes; floating membranes / multiple compartments.
+	* **Contraindications:** **Superficial cysts**, **honeycomb (thick septa) cysts**, **biliary communication**.
+	* **Precautions:** Avoid leakage (prevents spread & anaphylaxis); give **Albendazole before & after** procedure (reduces recurrence).
+* **Surgical Management:**
+	* For complicated cases (e.g., **biliary communication**): removal of cyst + fibrous layer (lung cases: partial/complete lobe removal).
+	* Give **antiparasitic therapy** to prevent recurrence; follow-up with **PET scan**.
+	* **Newer techniques:** Laparoscopic surgery (liver cysts), **radiofrequency ablation** (destroys inner cyst layer).
+* **Drug Therapy:**
+	* Used when surgery is not possible or incomplete: **Albendazole** and **Praziquantel** (reduces parasite viability).
+
+## Fasciola Hepatica
+[[docs/helminths#Classification\|#Classification]]
+
+##### 1. Classification, Hosts & Habitat
+* **Class:** Trematoda (**Hermaphroditic Fluke**) — commonly called the **Sheep Liver Fluke**.
+* **History & Distribution:**
+	* First trematode identified (**1379**) by **Jehan de Brie**; scientifically named in **1758** by **Carl Linnaeus**.
+	* **Worldwide distribution**, especially in **sheep-farming regions**.
+	* Causes **"liver rot"** in livestock $\rightarrow$ major economic losses in animal farming.
+* **Definitive Hosts:** **Sheep** (primary), goats, cattle, and **humans** (occasionally).
+	* **Adult Habitat:** **Liver**, mainly inside the **bile ducts** (survives and reproduces here, causing progressive liver tissue damage).
+* **Intermediate Hosts:**
+	* **1st Intermediate Host:** **Freshwater snails (*Lymnaea*)**.
+	* **2nd Intermediate Host / Carrier:** **Aquatic plants** (e.g., **watercress**).
+
+##### 2. Morphology
+| Stage          | Key Exam Features                                                                                                                                                                                                                                                                                                                                    |
+| :------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Adult Worm** | • **Leaf-shaped, flattened fluke**<br>• **~3 cm long × 1.5 cm wide**<br>• **Oral sucker** at anterior end + **ventral sucker**, branched **intestinal cecum**, **uterus**, **ovary**, **vitellaria**, and branched **testes**<br>• **Hermaphrodite**; lifespan **~5–10 years**                                                                       |
+| **Egg**        | • distinct **operculum** (cap-like lid) at one end<br>• **Bile-stained** (yellowish-brown)<br>• Unembryonated when passed in feces; **contains miracidium** when embryonated in water<br>• **Heavy — does not float in salt solution**<br>• **Morphologically identical to *Fasciolopsis buski*** (cannot be differentiated by egg morphology alone) |
+
+##### 3. Life Cycle
+![Pasted image 20261216093916.png](/img/user/Attachments/Pasted%20image%2020261216093916.png)
+* **Infective Stage for Humans:** **Metacercaria** (encysted on aquatic plants).
+* **Diagnostic Stage:** **Unembryonated operculated egg** in feces.
+	1. **Unembryonated eggs** passed in feces (sheep, cattle, humans) $\rightarrow$ **embryonate and hatch in water**, releasing **miracidia**.
+	2. **Miracidia infect freshwater snails (*Lymnaea*)** (1st intermediate host).
+	3. Inside snail tissue: develop through **sporocysts $\rightarrow$ rediae $\rightarrow$ cercariae** in **1–2 months**.
+	4. Free-swimming **cercariae** escape the snail and **encyst as metacercariae on aquatic plants** (2nd intermediate host).
+	5. **Infection:** Humans, sheep, or cattle ingest **contaminated raw water plants (e.g., watercress)**.
+	6. **Metacercariae excyst in the duodenum** $\rightarrow$ larvae penetrate intestinal wall and **migrate to the liver**.
+	7. Larvae **mature into adult flukes in the bile ducts in 3–4 months**.
+
+**Memory aid:** **Bile ducts (adult) $\rightarrow$ unembryonated egg in feces $\rightarrow$ water $\rightarrow$ miracidium $\rightarrow$ *Lymnaea* snail (sporocyst $\rightarrow$ redia $\rightarrow$ cercaria) $\rightarrow$ metacercaria on watercress $\rightarrow$ duodenum $\rightarrow$ liver/bile ducts.**
+
+##### 4. Pathogenicity & Clinical Features
+* Causes **liver fluke disease (fascioliasis)**; damages liver parenchyma during larval migration and obstructs bile ducts as adults.
+* **Acute Phase (Migratory):**
+	* **Fever**, **right abdominal pain**.
+	* **Liver enlargement (hepatomegaly)** and marked **eosinophilia**.
+* **Chronic Phase (Biliary):**
+	* **Bile duct blockage**.
+	* **Jaundice**, **hepatic fibrosis**, and **anemia**.
+	* **Gallstones** may occur.
+* **Rare Presentation — Halzoun (Pharyngeal Fascioliasis):**
+	* Acquired from **eating raw infected liver**.
+	* Causes **throat infection** with **breathing and swallowing difficulty**.
+
+##### 5. Laboratory Diagnosis & Imaging
+* **Stool Examination:** Detection of large, bile-stained, **operculated eggs** (note: **resembles *Fasciolopsis buski***; because eggs are **heavy and do not float in salt solution**, use sedimentation rather than salt flotation).
+* **Duodenal / Bile Sample:** Aspiration may also reveal eggs.
+* **Blood Test:** Increased **eosinophils (eosinophilia)**.
+* **Serology:** **ELISA**, immunofluorescence (IF), complement fixation (CF) — **ELISA detects early infection** (before egg shedding).
+* **Imaging:** **Ultrasound, CT, ERCP, and cholangiography** to assess liver and bile duct damage.
+
+##### 6. Treatment & Prevention (Prophylaxis)
+###### Treatment
+* **Drug of Choice:** **Triclabendazole** (**single oral dose**).
+* **Alternative:** **Bithionol** (longer course).
+
+## Schistosoma
+- also known as blood flukes
+- trematode are usually monoecious but these are dioecious meaning male and female sex are different
+- they live in blood vessels
+- species
+	- Schistosoma haematobium : settles in urinary tract also known as bladder fluke
+	- Schistosoma japonicum : it cause intestinal / liver damage
+	- Schistosoma mansoni
+- male is short and thin compared to female
+- Eggs : oval , unlike other trematode schistosome egg are non operculated
+	- large lateral spine : mansoni
+	- terminal spine : haematobium
+	- small spine : japonicum
+- ![Pasted image 20261221203810.png\|441](/img/user/Attachments/Pasted%20image%2020261221203810.png)
+
+
+Larval Stages
+- Schistosoma passes through four distinct larval stages—miracidium, sporocyst, cercaria, and schistosomulum
+- 1. meracidium : Ciliated , hatches from the egg and swims to penetrate a specific freshwater snail thus **infective stage** for snail
+- 2. sporocyst: **Sac-like stage** (two generations: mother and daughter sporocysts) that multiplies **asexually** inside the snail to produce thousands of cercariae.
+- 3. cercaria : **Fork-tailed  larva** and the **infective stage** for humans; actively penetrates intact skin using proteolytic enzymes.
+- 4. Schistosomulum : **Tailless juvenile stage** formed immediately after the cercaria sheds its forked tail upon entering the skin; migrates via the lungs to the liver to mature.
+- unlike other trematodes this one does not have any radia and metacercaria stage. Because there is no metacercaria, humans are infected directly by swimming **fork-tailed cercariae** rather than by ingesting contaminated food or water.
+
+
+Life Cycle
+- **humans act as the definitive host** (sexual reproduction) and **freshwater snails act as the intermediate host** (asexual multiplication).
+- egg exit human body via feces
+- Upon contact with fresh water, the non-operculated eggs rupture and release free-swimming, ciliated <mark style="background: #BBFABBA6;">miracidia</mark>.
+- Miracidia swim to locate and penetrate a freshwater snail. Inside the snail, they develop into <mark style="background: #BBFABBA6;">mother sporocysts</mark>, which produce **daughter sporocysts** that multiply asexually into thousands of <mark style="background: #BBFABBA6;">cercariae</mark>.
+- Fork-tailed **cercariae** emerge from the snail into the water and swim in search of a human host and penetrate the human skin loosing its tail and become <mark style="background: #BBFABBA6;">schistosomula</mark>
+- schistosomula enters venous circulation and eventually reach hepatic portal system where they mature into adult male and female worm
+- Adult worms pair up and migrate against blood flow to their target venous plexus to lay eggs
+	- **Vesical (bladder) venous plexus:** _S. haematobium_
+	- **Mesenteric veins (intestine):** _S. mansoni_ (inferior mesenteric) and _S. japonicum_ (superior mesenteric)
+
+Pathogenesis and clinical features
+1. ceracarial dermatitis / swimmer's itch
+	- hypersensitive rexn causing itch, rash develop
+2. Acute Schistosomiasis ("Katayama Fever")
+	- hypersensitive rexn , worm maturation and the sudden onset of massive egg deposition.
+	- fever, marked peripheral eosinophilia
+3. Chronic Hepatosplenic & Intestinal Schistosomiasis (S. mansoni, S. japonicum)
+	- eggs which went inside liver cause collagen deposition
+	- cause fibrosis which thickens the portal tract
+	- splenomegally, intestinal disease
+- Chronic Urogenital Schistosomiasis & Bladder Cancer (S. haematobium)
+	- due to egg deposition it causes granulomatous inflammation , fibrosis, and calcification of the bladder wall and ureters.
