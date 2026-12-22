@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-11-02T19:26:56.490+05:30","updated":"2026-12-08T20:00:16.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
+{"dg-publish":true,"permalink":"/docs/parasitology/","tags":["sem4","flashcards/sem4"],"created":"2026-12-22T19:08:59.600+05:30","updated":"2026-12-21T10:06:04.000+05:30","dg-note-properties":{"Sem4Sub":"Parasitology-and-blood-cell-disorder","tags":["sem4","flashcards/sem4"],"Subject":["Microbiology","Parasitology"]}}
 ---
 
 links
@@ -37,7 +37,7 @@ classification
 			3. schistosoma japonicum
 		2. [[docs/Parasitology Examples#B. Hermaphroditic Flukes \| Hermaphroditic Flukes]]
 			1. lung fluke : paragonimus westermani
-			2. liver fluke : fasciola hepatica
+			2. liver fluke : fasciola hepatica [[docs/helminths#Fasciola Hepatica\|Fasciola Hepatica]]
 			3. intestinal fluke : fasciolopsis buski
 	3. **cestode (tapeworm)**
 		1. Pseudophyllidea

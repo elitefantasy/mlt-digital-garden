@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"permalink":"/docs/vibrio-cholera/","tags":["flashcards"],"created":"2026-09-25T19:05:29.490+05:30","updated":"2026-09-25T19:22:08.000+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Microbiology"]}}
+{"dg-publish":true,"permalink":"/docs/vibrio-cholera/","tags":["flashcards"],"created":"2026-09-25T19:05:29.490+05:30","updated":"2026-12-22T20:34:40.000+05:30","dg-note-properties":{"tags":["flashcards"],"Subject":["Microbiology"]}}
 ---
 
-[[docs/Gram Negative Bacilli\|Gram Negative Bacilli]]
+[[docs/Gram Negative bacteria\|Gram Negative bacteria]]
 
 
 ### 1. Taxonomy & Classification
