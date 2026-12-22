@@ -1,6 +1,15 @@
 ---
-{"dg-publish":true,"permalink":"/ncahp-b-voc-mlt-drafts-and-updates/","created":"2026-12-22T20:43:17.590+05:30","updated":"2026-12-22T21:23:12.000+05:30","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/ncahp-b-voc-mlt-drafts-and-updates/","created":"2026-12-22T20:43:17.590+05:30","updated":"2026-12-22T21:40:06.000+05:30","dg-note-properties":{}}
 ---
+
+
+
+### 3 Aug 2016
+[BVOC UGC Course Intro](https://www.ugc.gov.in/pdfnews/7966971_UGC-letter-reg-B.Voc.pdf?hl=en-IN#:~:text=under%20section%2022(3)%20of%20UGC%20Act%2C%201956,should%20be%20considered%20eligible%20for%20the%20trans)
+
+just the course guideline [UGC COURSE Guideline](https://www.ugc.gov.in/pdfnews/8508026_guidelines-on-b-voc_final.pdf?hl=en-IN#:~:text=Degree%20with%20multiple%20exits%20such%20as%20Diploma%2FAdvanced,This%20would%20enable%20the%20graduates%20completing%20B)
+
+
 
 
 
